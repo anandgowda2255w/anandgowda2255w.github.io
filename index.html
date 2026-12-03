@@ -53,11 +53,14 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
     <h3><button type="button" aria-expanded="true"><b class="kanji" aria-hidden="true">問</b><span><span lang="en">Manufacturing data AI assistant</span><span lang="ja">製造データ分析AIアシスタント</span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
-        <p><span lang="en">People ask about production in everyday language. A local language model picks the right analysis, runs it on the factory's database, and shows the result as a chart.</span><span lang="ja">自然言語の質問から、ローカルLLMが適切な分析処理を自動で選択・実行し、結果をグラフで表示します。</span></p>
+        <h4><span lang="en">The problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">Finding out why a machine stopped, or which line is falling behind, usually means digging through reports or waiting for someone who can.</span><span lang="ja">設備が止まった理由や遅れているラインを知るには、レポートを調べたり、詳しい担当者の回答を待ったりする必要があります。</span></p>
+        <h4><span lang="en">What it does</span><span lang="ja">できること</span></h4>
         <ul>
-          <li><span lang="en">Covers equipment effectiveness (OEE), downtime, production output and ERP data</span><span lang="ja">設備総合効率（OEE）、ダウンタイム、生産実績、ERPデータの分析に対応</span></li>
-          <li><span lang="en">Reads the database without being able to change it, and validates every input</span><span lang="ja">データベースは読み取り専用とし、入力値検証とエラーハンドリングを実装</span></li>
-          <li><span lang="en">Researched connecting the same data to Claude and ChatGPT through an MCP server</span><span lang="ja">MCPサーバーによるClaude・ChatGPTとの連携方式を調査・検証</span></li>
+          <li><span lang="en">You type a question in everyday language and get an answer with a chart</span><span lang="ja">普段の言葉で質問すると、グラフ付きで回答します</span></li>
+          <li><span lang="en">A local AI model picks the right analysis: equipment effectiveness (OEE), downtime, production output or ERP data</span><span lang="ja">ローカルLLMが、設備総合効率（OEE）、ダウンタイム、生産実績、ERPデータから適切な分析を選びます</span></li>
+          <li><span lang="en">It can read the factory's database but never change it</span><span lang="ja">データベースは読み取り専用で、データを変更することはありません</span></li>
+          <li><span lang="en">I also researched connecting the same data to Claude and ChatGPT through an MCP server</span><span lang="ja">MCPサーバーによるClaude・ChatGPTとの連携方式も調査・検証しました</span></li>
         </ul>
         <p class="tech">Python, FastAPI, Streamlit, PostgreSQL, Ollama, MCP</p>
       </div>
@@ -71,45 +74,129 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
   </article>
   <article class="scroll">
     <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">索</b><span><span lang="en">Document search and question answering</span><span lang="ja">RAG型AI検索・質問応答システム</span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
-    <div class="body"><div>
-      <p><span lang="en">A retrieval-augmented generation (RAG) system that finds the relevant passages in manufacturing documents, reranks them and writes an answer from the best ones. If one AI provider fails, it switches to another.</span><span lang="ja">製造業の文書から関連箇所をベクトル検索し、再ランキングした内容をもとに回答を生成します。複数のLLM APIを統合し、障害時は自動で切り替えます。</span></p>
-      <p class="tech">Python, FastAPI, LangChain, LangGraph, BGE-M3, pgvector, Docker</p>
-    </div></div>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">The problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">The answer you need is often buried in long manuals and records, and a normal search misses it unless you type the exact words.</span><span lang="ja">必要な答えは長いマニュアルや記録の中に埋もれがちで、通常の検索では正確な言葉を入力しないと見つかりません。</span></p>
+        <h4><span lang="en">What it does</span><span lang="ja">できること</span></h4>
+        <ul>
+          <li><span lang="en">Searches manufacturing documents by meaning, so different wording still finds the right passage</span><span lang="ja">意味で検索するため、言い回しが違っても該当箇所が見つかります</span></li>
+          <li><span lang="en">Puts the most useful passages first, then writes an answer from them</span><span lang="ja">役立つ順に並べ替え、その内容をもとに回答を生成します</span></li>
+          <li><span lang="en">Keeps working when an AI provider is down by switching to another one</span><span lang="ja">AIサービスが停止しても、別のサービスに切り替えて動き続けます</span></li>
+        </ul>
+        <p class="tech">Python, FastAPI, LangChain, LangGraph, BGE-M3, pgvector, Docker</p>
+      </div>
+      <div class="demo" data-demo="rag">
+        <h4><span lang="en">Search the manuals</span><span lang="ja">マニュアルを検索</span></h4>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+      </div>
+    </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">試</b><span><span lang="en">Exam management platform</span><span lang="ja">試験管理システム</span></span><small><span lang="en">Nichi-In training, 2026</span><span lang="ja">社内研修、2026年</span></small></button></h3>
-    <div class="body"><div>
-      <p><span lang="en">Generates multiple-choice exams, sends them as time-limited links and scores them automatically. Built in a team of four.</span><span lang="ja">選択式試験の自動生成、期限付きリンクでの配信、自動採点を行うシステム。4名チームで開発しました。</span></p>
-      <p class="tech">React, Node.js, Express, MongoDB, JWT</p>
-    </div></div>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">試</b><span><span lang="en">Exam management platform</span><span lang="ja">試験管理システム</span></span><small><span lang="en">Nichi-In team project, 2026</span><span lang="ja">社内チーム開発、2026年</span></small></button></h3>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">The problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">Writing tests, sending them out and marking them by hand takes trainers hours, and everyone waits for their results.</span><span lang="ja">試験の作成、配布、採点を手作業で行うと時間がかかり、結果が出るまで受験者も待たされます。</span></p>
+        <h4><span lang="en">What it does</span><span lang="ja">できること</span></h4>
+        <ul>
+          <li><span lang="en">Keeps questions sorted by subject, topic and difficulty, and builds a new exam from the conditions you choose</span><span lang="ja">問題を科目・トピック・難易度別に管理し、条件を選ぶだけで試験を自動生成します</span></li>
+          <li><span lang="en">Sends each exam as a link that expires and only opens for the right people</span><span lang="ja">期限付きリンクで配信し、認証された受験者だけが開けます</span></li>
+          <li><span lang="en">Marks the answers automatically and turns the results into charts</span><span lang="ja">自動で採点し、結果を集計してグラフで表示します</span></li>
+        </ul>
+        <p class="tech">React, Node.js, Express, MongoDB, JWT</p>
+      </div>
+      <div class="demo" data-demo="exam">
+        <h4><span lang="en">Take a short exam</span><span lang="ja">ミニ試験を受ける</span></h4>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+      </div>
+    </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">乗</b><span><span lang="en">Carpool matching</span><span lang="ja">相乗りマッチングシステム</span></span><small><span lang="en">Nichi-In training, 2025 to 2026</span><span lang="ja">社内研修、2025〜2026年</span></small></button></h3>
-    <div class="body"><div>
-      <p><span lang="en">Matches drivers and riders by origin, destination and time, with accounts and a REST API behind it.</span><span lang="ja">出発地・目的地・時間帯をもとに利用者同士をマッチングします。認証機能とREST APIも実装しました。</span></p>
-      <p class="tech">Python, Django, FastAPI, React, MySQL</p>
-    </div></div>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">乗</b><span><span lang="en">Carpool matching</span><span lang="ja">相乗りマッチングシステム</span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">The problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">People going the same way at the same time often travel alone, because they have no easy way to find each other.</span><span lang="ja">同じ時間に同じ方向へ向かう人がいても、お互いを見つける手段がなく、別々に移動しがちです。</span></p>
+        <h4><span lang="en">What it does</span><span lang="ja">できること</span></h4>
+        <ul>
+          <li><span lang="en">Matches drivers and riders by starting point, destination and time</span><span lang="ja">出発地・目的地・時間帯をもとに、運転者と同乗者をマッチングします</span></li>
+          <li><span lang="en">Gives each person their own account with a secure sign-in</span><span lang="ja">ユーザー登録とログインで、利用者ごとに情報を管理します</span></li>
+          <li><span lang="en">Connects the website to the matching system through REST APIs</span><span lang="ja">REST APIで画面とマッチング処理をつないでいます</span></li>
+        </ul>
+        <p class="tech">Python, Django, FastAPI, React, MySQL</p>
+      </div>
+      <div class="demo" data-demo="ride">
+        <h4><span lang="en">Find a ride</span><span lang="ja">相乗りを探す</span></h4>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+      </div>
+    </div></div></div>
   </article>
   <article class="scroll">
     <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">株</b><span><span lang="en">Nikkei 225 analysis</span><span lang="ja">日経225データ分析</span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
-    <div class="body"><div>
-      <p><span lang="en">Studies trends and volatility in the Japanese stock index, and presents them in dashboards.</span><span lang="ja">日経225のトレンドと変動を時系列分析し、ダッシュボードで可視化しました。</span></p>
-      <p class="tech">Python, Pandas, NumPy, Power BI</p>
-    </div></div>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">The problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">Share prices jump around every day, which makes it hard to see where the market is really heading or when it became risky.</span><span lang="ja">株価は毎日大きく動くため、市場全体の方向や、変動が激しかった時期を読み取るのは簡単ではありません。</span></p>
+        <h4><span lang="en">What it does</span><span lang="ja">できること</span></h4>
+        <ul>
+          <li><span lang="en">Collects and cleans price data for the Nikkei 225, Japan's main stock index</span><span lang="ja">日経225の価格データを収集し、分析しやすい形に整えます</span></li>
+          <li><span lang="en">Separates the long-term trend from the daily noise, and picks out the unstable periods</span><span lang="ja">日々の細かな動きから長期トレンドを取り出し、変動の激しい時期を見つけます</span></li>
+          <li><span lang="en">Presents the findings in charts and dashboards that are quick to read</span><span lang="ja">結果をグラフとダッシュボードでわかりやすく表示します</span></li>
+        </ul>
+        <p class="tech">Python, Pandas, NumPy, Seaborn, Power BI</p>
+      </div>
+      <div class="demo" data-demo="nikkei">
+        <h4><span lang="en">Find the trend</span><span lang="ja">トレンドを見つける</span></h4>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+      </div>
+    </div></div></div>
   </article>
   <article class="scroll">
     <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">球</b><span><span lang="en">IPL cricket dashboard</span><span lang="ja">IPLクリケット分析ダッシュボード</span></span><small><span lang="en">Zidio internship, 2024</span><span lang="ja">Zidio インターンシップ、2024年</span></small></button></h3>
-    <div class="body"><div>
-      <p><span lang="en">Explores match results, players and teams with interactive filters.</span><span lang="ja">試合結果・選手・チームの統計を条件別に分析できます。</span></p>
-      <p class="tech">Power BI, Python, MySQL</p>
-    </div></div>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">The problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">A cricket season produces hundreds of scorecards, so a simple question like "who improved this year?" takes a lot of digging.</span><span lang="ja">クリケットの1シーズンには膨大な試合記録があり、「今年伸びたチームは？」という簡単な疑問でも調べるのは大変です。</span></p>
+        <h4><span lang="en">What it does</span><span lang="ja">できること</span></h4>
+        <ul>
+          <li><span lang="en">Brings match results, player performance and team statistics into one dashboard</span><span lang="ja">試合結果、選手成績、チーム統計を1つのダッシュボードにまとめます</span></li>
+          <li><span lang="en">Lets you combine filters to compare exactly what you're interested in</span><span lang="ja">条件を組み合わせて、知りたい内容だけを比較できます</span></li>
+          <li><span lang="en">Updates every chart as soon as you change a filter</span><span lang="ja">条件を変えると、グラフがすぐに切り替わります</span></li>
+        </ul>
+        <p class="tech">Power BI, Python, Pandas, MySQL</p>
+      </div>
+      <div class="demo" data-demo="ipl">
+        <h4><span lang="en">Compare the teams</span><span lang="ja">チームを比べる</span></h4>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+      </div>
+    </div></div></div>
   </article>
   <article class="scroll">
     <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">予</b><span><span lang="en">Financial forecasting</span><span lang="ja">金融時系列データの予測</span></span><small><span lang="en">ITC Infotech internship, 2024</span><span lang="ja">ITC Infotech インターンシップ、2024年</span></small></button></h3>
-    <div class="body"><div>
-      <p><span lang="en">Forecasts cryptocurrency and stock prices with ARIMA and SARIMA models.</span><span lang="ja">ARIMA・SARIMAモデルで暗号資産と株価を予測しました。</span></p>
-      <p class="tech">Python, Pandas, statsmodels, Flask</p>
-    </div></div>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">The problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">Past prices contain trends and repeating patterns, but they're difficult to judge by eye and even harder to project forward.</span><span lang="ja">過去の価格にはトレンドや周期的な動きがありますが、目で見て判断し、将来を予測するのは困難です。</span></p>
+        <h4><span lang="en">What it does</span><span lang="ja">できること</span></h4>
+        <ul>
+          <li><span lang="en">Studies cryptocurrency and stock prices to find their trend and any repeating pattern</span><span lang="ja">暗号資産と株価を分析し、トレンドと周期性を見つけます</span></li>
+          <li><span lang="en">Forecasts future prices with ARIMA, a statistical model that learns from past movement</span><span lang="ja">過去の動きから学ぶ統計モデルARIMAで、将来の価格を予測します</span></li>
+          <li><span lang="en">Uses SARIMA when the pattern repeats, so the forecast follows the cycle too</span><span lang="ja">周期性がある場合はSARIMAを使い、その動きも予測に反映します</span></li>
+        </ul>
+        <p class="tech">Python, Pandas, statsmodels, Flask, Tkinter</p>
+      </div>
+      <div class="demo" data-demo="fore">
+        <h4><span lang="en">Make a forecast</span><span lang="ja">予測してみる</span></h4>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+      </div>
+    </div></div></div>
   </article>
 </section>
 
@@ -153,6 +240,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
 
 <div class="run" aria-hidden="true"><svg viewBox="0 0 48 42"><path class="sc" d="M27 13C20 8 12 13 2 7c4 7 14 10 24 9z"/><g class="leg a"><path d="M17 24l7 7-4 9h5"/></g><g class="leg b"><path d="M17 24l7 7-4 9h5"/></g><path class="bd" d="M27 15 17 24"/><path class="am" d="M25 16 7 19M25 18 9 24"/><circle cx="31" cy="10" r="5.5"/></svg></div>
 <script src="scene.js"></script>
+<script src="demos.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

@@ -87,6 +87,38 @@ code{font:.95em ui-monospace,Consolas,monospace;color:var(--water);overflow-wrap
 .row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
 @keyframes grow{from{transform:scaleX(0)}}
 
+.split>div:first-child h4{font-size:1.1rem;margin:20px 0 4px}
+.split>div:first-child h4:first-child{margin-top:0}
+.split ul{margin-top:8px}
+
+/* Interactive project examples */
+.split .demo{align-self:start}
+.qs.side{grid-template-columns:repeat(auto-fit,minmax(86px,1fr));margin:10px 0}
+.qs.side button{text-align:center;padding-inline:6px}
+.qs button:disabled{cursor:default}
+.qs button.right{background:#8fe0bb;color:var(--night)}
+.qs button.wrong{background:#ff9d8a;color:var(--night)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:12px 0 16px}
+.demo label{display:block}
+.demo select{display:block;width:100%;font:inherit;color:inherit;background:#1c2b58;border:0;padding:9px 10px}
+.demo input[type=range]{display:block;width:100%;height:30px;accent-color:var(--water)}
+.demo input[type=checkbox]{width:18px;height:18px;margin-right:8px;vertical-align:-3px;accent-color:var(--water)}
+.hit-text{padding:10px 0;border-top:1px solid var(--line);line-height:1.45}
+.hit-text small{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;color:var(--mute)}
+.hit-text:first-child{border:0}
+.hit-text.best{color:#fff;font-weight:700}
+.ride{padding:12px 0;border-top:1px solid var(--line)}
+.ride p{display:flex;justify-content:space-between;font-weight:700}
+.stops{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:6px;font-size:.9rem;color:var(--mute)}
+.stops span{padding:1px 8px;background:#1c2b58}
+.stops .on{background:var(--water);color:var(--night)}
+.plot{position:relative;margin-top:8px}
+.plot svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}
+.plot span{position:absolute;left:0;font-size:.8rem;color:var(--mute);pointer-events:none}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.9rem;margin-top:8px}
+.key i{display:inline-block;width:18px;height:4px;margin-right:7px;vertical-align:4px}
+.read{min-height:3.2em;margin-top:8px}
+
 /* Skills as the five elements */
 #skills{background:#050817}
 .sub{margin-top:-16px;color:var(--mute)}

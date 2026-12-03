@@ -127,9 +127,16 @@ $('#still').onclick = () => {
 };
 
 /* Projects open one at a time */
+let holding = 0;
+['wheel', 'touchmove', 'keydown', 'pointerdown'].forEach(e => addEventListener(e, () => { holding++; }, { passive: true }));
 $$('.scroll').forEach(a => a.querySelector('button').onclick = () => {
-  const open = !a.classList.contains('open');
+  const open = !a.classList.contains('open'), top = a.getBoundingClientRect().top, began = performance.now(), id = ++holding;
   $$('.scroll').forEach(o => { const on = o === a && open; o.classList.toggle('open', on); o.querySelector('button').setAttribute('aria-expanded', on); });
+  (function hold() { // keep the clicked project in place while the one above it closes
+    if (id !== holding) return;
+    scrollBy({ top: a.getBoundingClientRect().top - top, behavior: 'instant' });
+    if (performance.now() - began < 650) requestAnimationFrame(hold);
+  })();
 });
 
 /* Headings are cut in when they arrive. The wrapper is watched because a clipped heading may not count as visible. */
@@ -157,7 +164,7 @@ addEventListener('resize', onScroll);
 function setLang(l) {
   root.lang = root.dataset.lang = l;
   document.title = l === 'ja' ? 'ナーグラージ・アーナンド | AI・Pythonバックエンドエンジニア' : 'Nagraj Anand, AI and Python backend engineer';
-  answer(); showSkill(); stillLabel(); onScroll();
+  answer(); renderDemos(); showSkill(); stillLabel(); onScroll();
 }
 $('#lang').onclick = () => { const l = ja() ? 'en' : 'ja'; try { localStorage.setItem('lang', l); } catch (e) {} setLang(l); };
 setLang(root.lang);
