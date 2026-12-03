@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nagraj Anand, AI and Python backend engineer</title>
+<meta name="description" content="Nagraj Anand is a bilingual engineer in Bengaluru who builds AI assistants and Python backends. Portfolio in English and Japanese.">
+<meta property="og:title" content="Nagraj Anand, AI and Python backend engineer">
+<meta property="og:description" content="AI assistants and Python backends for manufacturing data. In English and Japanese.">
+<meta name="theme-color" content="#165e83">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23165e83'/%3E%3Cpath d='M7 24V15h4v9zM14 24V8h4v16zM21 24v-6h4v6z' fill='%23fff'/%3E%3C/svg%3E">
+<script>
+(function(){var q=new URLSearchParams(location.search).get('lang'),s;try{s=localStorage.getItem('lang')}catch(e){}
+var l=q||s||((navigator.language||'').indexOf('ja')===0?'ja':'en');l=l==='ja'?'ja':'en';
+document.documentElement.lang=l;document.documentElement.dataset.lang=l})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Text appears twice, in lang="en" and lang="ja". The page shows one at a time. -->
+<div class="top">
+<header class="wrap bar">
+  <a class="name" href="#top">Nagraj Anand</a>
+  <nav aria-label="Sections">
+    <a href="#projects"><span lang="en">Projects</span><span lang="ja">開発実績</span></a>
+    <a href="#experience"><span lang="en">Experience</span><span lang="ja">経歴</span></a>
+    <a href="#contact"><span lang="en">Contact</span><span lang="ja">連絡先</span></a>
+  </nav>
+  <button id="lang" type="button"><span lang="en"><span class="keep" lang="ja">日本語</span></span><span lang="ja"><span class="keep" lang="en">English</span></span></button>
+</header>
+
+<section class="wrap hero" id="top">
+  <div>
+    <h1><span lang="en">I build AI that answers questions about factory data.</span><span lang="ja">製造データの質問に答えるAIを開発しています。</span></h1>
+    <p class="lead"><span lang="en">I'm Nagraj Anand, a bilingual engineer in Bengaluru. I write Python backends and generative AI applications, and I work in English and Japanese.</span><span lang="ja">ナーグラージ・アーナンドです。インド・ベンガルールのバイリンガルエンジニアとして、Pythonのバックエンドと生成AIアプリケーションを開発しています。</span></p>
+    <p class="actions"><a class="btn" href="mailto:anandsumi555@gmail.com"><span lang="en">Email me</span><span lang="ja">メールを送る</span></a> <a class="plain" href="#projects"><span lang="en">See my projects</span><span lang="ja">開発実績を見る</span></a></p>
+  </div>
+  <div class="demo">
+    <h2><span lang="en">Ask the factory</span><span lang="ja">工場に聞いてみる</span></h2>
+    <div class="qs" id="qs"></div>
+    <div id="out" aria-live="polite"></div>
+    <p class="note"><span lang="en">A simplified example of my manufacturing assistant, with sample data.</span><span lang="ja">製造データ分析AIアシスタントの簡易例です。数値はサンプルです。</span></p>
+  </div>
+</section>
+</div>
+
+<main>
+<section class="wrap" id="projects">
+  <h2 class="big"><span lang="en">Projects</span><span lang="ja">開発実績</span></h2>
+
+  <article class="lead-project">
+    <div>
+      <h3><span lang="en">Manufacturing data AI assistant</span><span lang="ja">製造データ分析AIアシスタント</span></h3>
+      <p class="when"><span lang="en">Nichi-In Software Solutions, June to October 2026</span><span lang="ja">日印ソフトウェア、2026年6月〜10月</span></p>
+    </div>
+    <div>
+      <p><span lang="en">People ask about production in everyday language. A local language model picks the right analysis, runs it on the factory's database, and shows the result as a chart.</span><span lang="ja">自然言語の質問から、ローカルLLMが適切な分析処理を自動で選択・実行し、結果をグラフで表示します。</span></p>
+      <ul>
+        <li><span lang="en">Covers equipment effectiveness (OEE), downtime, production output and ERP data</span><span lang="ja">設備総合効率（OEE）、ダウンタイム、生産実績、ERPデータの分析に対応</span></li>
+        <li><span lang="en">Reads the database without being able to change it, and validates every input</span><span lang="ja">データベースは読み取り専用とし、入力値検証とエラーハンドリングを実装</span></li>
+        <li><span lang="en">Researched connecting the same data to Claude and ChatGPT through an MCP server</span><span lang="ja">MCPサーバーによるClaude・ChatGPTとの連携方式を調査・検証</span></li>
+      </ul>
+      <p class="tech">Python, FastAPI, Streamlit, PostgreSQL, Ollama, MCP</p>
+    </div>
+  </article>
+
+  <article class="lead-project">
+    <div>
+      <h3><span lang="en">Document search and question answering</span><span lang="ja">RAG型AI検索・質問応答システム</span></h3>
+      <p class="when"><span lang="en">Nichi-In Software Solutions, March to April 2026</span><span lang="ja">日印ソフトウェア、2026年3月〜4月</span></p>
+    </div>
+    <div>
+      <p><span lang="en">A retrieval-augmented generation (RAG) system that finds the relevant passages in manufacturing documents and writes an answer from them. If one AI provider fails, it switches to another.</span><span lang="ja">製造業の文書から関連箇所を検索し、その内容をもとに回答を生成します。複数のLLM APIを統合し、障害時は自動で切り替えます。</span></p>
+      <ol class="flow">
+        <li><span lang="en">Split documents</span><span lang="ja">文書を分割</span></li>
+        <li><span lang="en">Create embeddings</span><span lang="ja">埋め込み生成</span></li>
+        <li><span lang="en">Search by meaning</span><span lang="ja">ベクトル検索</span></li>
+        <li><span lang="en">Rerank results</span><span lang="ja">再ランキング</span></li>
+        <li><span lang="en">Write the answer</span><span lang="ja">回答を生成</span></li>
+      </ol>
+      <p class="tech">Python, FastAPI, LangChain, LangGraph, BGE-M3, pgvector, Docker</p>
+    </div>
+  </article>
+
+  <h3 class="more"><span lang="en">Earlier work</span><span lang="ja">その他の開発</span></h3>
+  <ul class="list">
+    <!-- To add a project, copy one <li> block and change the text. -->
+    <li>
+      <h4><span lang="en">Exam management platform</span><span lang="ja">試験管理システム</span></h4>
+      <p><span lang="en">Generates multiple-choice exams, sends them as time-limited links and scores them automatically. Built in a team of four.</span><span lang="ja">選択式試験の自動生成、期限付きリンクでの配信、自動採点を行うシステム。4名チームで開発。</span></p>
+      <p class="tech">React, Node.js, Express, MongoDB<br><span lang="en">2026</span><span lang="ja">2026年</span></p>
+    </li>
+    <li>
+      <h4><span lang="en">Carpool matching</span><span lang="ja">相乗りマッチングシステム</span></h4>
+      <p><span lang="en">Matches drivers and riders by origin, destination and time.</span><span lang="ja">出発地・目的地・時間帯をもとに、利用者同士をマッチング。</span></p>
+      <p class="tech">Django, FastAPI, React, MySQL<br><span lang="en">2025 to 2026</span><span lang="ja">2025〜2026年</span></p>
+    </li>
+    <li>
+      <h4><span lang="en">Nikkei 225 analysis</span><span lang="ja">日経225データ分析</span></h4>
+      <p><span lang="en">Looks at trends and volatility in the Japanese stock index, with dashboards.</span><span lang="ja">日経225のトレンドと変動を時系列分析し、ダッシュボードで可視化。</span></p>
+      <p class="tech">Python, Pandas, Power BI<br><span lang="en">2025</span><span lang="ja">2025年</span></p>
+    </li>
+    <li>
+      <h4><span lang="en">IPL cricket dashboard</span><span lang="ja">IPLクリケット分析ダッシュボード</span></h4>
+      <p><span lang="en">Explores match results, players and teams with filters.</span><span lang="ja">試合結果・選手・チームの統計を条件別に分析。</span></p>
+      <p class="tech">Power BI, Python, MySQL<br><span lang="en">2024</span><span lang="ja">2024年</span></p>
+    </li>
+    <li>
+      <h4><span lang="en">Financial forecasting</span><span lang="ja">金融時系列データの予測</span></h4>
+      <p><span lang="en">Forecasts cryptocurrency and stock prices with ARIMA and SARIMA models.</span><span lang="ja">ARIMA・SARIMAモデルによる暗号資産と株価の予測。</span></p>
+      <p class="tech">Python, statsmodels, Flask<br><span lang="en">2024</span><span lang="ja">2024年</span></p>
+    </li>
+  </ul>
+</section>
+
+<div class="tint">
+<section class="wrap two" id="experience">
+  <div>
+    <h2 class="big"><span lang="en">Experience</span><span lang="ja">経歴</span></h2>
+    <ul class="jobs">
+      <li><h3><span lang="en">Bilingual Engineer</span><span lang="ja">バイリンガルエンジニア</span></h3><p><span lang="en">Nichi-In Software Solutions</span><span lang="ja">日印ソフトウェア</span></p><p class="when"><span lang="en">August 2025 to now</span><span lang="ja">2025年8月〜現在</span></p></li>
+      <li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p>Zidio Development</p><p class="when"><span lang="en">Completed February 2025</span><span lang="ja">2025年2月修了</span></p></li>
+      <li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p>ITC Infotech</p><p class="when"><span lang="en">August 2024</span><span lang="ja">2024年8月修了</span></p></li>
+      <li><h3><span lang="en">Bachelor's degree, Mathematics and Computer Science</span><span lang="ja">数学・コンピュータサイエンス専攻 学士</span></h3><p><span lang="en">Nrupathunga University</span><span lang="ja">ヌルパトゥンガ大学</span></p><p class="when"><span lang="en">Graduated July 2025</span><span lang="ja">2025年7月卒業</span></p></li>
+    </ul>
+  </div>
+  <div>
+    <h2 class="big"><span lang="en">Skills</span><span lang="ja">スキル</span></h2>
+    <dl>
+      <dt><span lang="en">Generative AI</span><span lang="ja">生成AI</span></dt><dd>Tool calling, RAG, LangChain, LangGraph, Ollama, MCP</dd>
+      <dt><span lang="en">Backend</span><span lang="ja">バックエンド</span></dt><dd>Python, FastAPI, Django, Node.js, Express</dd>
+      <dt><span lang="en">Databases</span><span lang="ja">データベース</span></dt><dd>PostgreSQL, pgvector, MySQL, MongoDB, SQLite</dd>
+      <dt><span lang="en">Data and frontend</span><span lang="ja">データ分析・フロントエンド</span></dt><dd>Pandas, NumPy, Power BI, Streamlit, React</dd>
+      <dt><span lang="en">Languages</span><span lang="ja">語学</span></dt><dd><span lang="en">Japanese (JLPT N3, studying for N2), English (business level), Kannada (native)</span><span lang="ja">日本語（JLPT N3合格、N2学習中）、英語（ビジネスレベル）、カンナダ語（母語）</span></dd>
+    </dl>
+  </div>
+</section>
+</div>
+
+<section class="wrap contact" id="contact">
+  <h2><span lang="en">Let's talk, in English or Japanese.</span><span lang="ja">日本語でも英語でも、お気軽にご連絡ください。</span></h2>
+  <p><a href="mailto:anandsumi555@gmail.com">anandsumi555@gmail.com</a><a href="https://github.com/anandgowda2255w">github.com/anandgowda2255w</a></p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
