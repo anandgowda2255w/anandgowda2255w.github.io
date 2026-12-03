@@ -163,7 +163,7 @@ addEventListener('resize', onScroll);
 /* Language */
 function setLang(l) {
   root.lang = root.dataset.lang = l;
-  document.title = l === 'ja' ? 'ナーグラージ・アーナンド | AI・Pythonバックエンドエンジニア' : 'Nagraj Anand, AI and Python backend engineer';
+  document.title = l === 'ja' ? 'アーナンド・ナーガラージュ | AI・Pythonバックエンドエンジニア' : 'Anand Nagaraju, AI and Python backend engineer';
   answer(); renderDemos(); showSkill(); stillLabel(); onScroll();
 }
 $('#lang').onclick = () => { const l = ja() ? 'en' : 'ja'; try { localStorage.setItem('lang', l); } catch (e) {} setLang(l); };
