@@ -57,7 +57,7 @@
       out: s => {
         const q = [0, 1, 2].map(i => bank[s.topic][(i * 2 + s.set) % 5]), done = [0, 1, 2].every(i => s.a[i] != null), score = q.filter((x, i) => s.a[i] === x[2]).length;
         return q.map((x, i) => `<p><b>${T(x[0])}</b></p><div class="qs side">${x[1].map((o, n) => `<button type="button" data-k="a${i}" data-v="${n}" aria-pressed="${s.a[i] === n}"${done ? ` disabled class="${n === x[2] ? 'right' : s.a[i] === n ? 'wrong' : ''}"` : ''}>${T(o)}</button>`).join('')}</div>`).join('') +
-          `<p class="answer" role="status">${done ? T([`Marked instantly: ${score} out of 3.`, `自動採点：3問中${score}問正解`]) : T(['Answer all three to get your score.', '3問すべて答えると採点されます。'])}</p>` + (done ? `<div class="qs"><button type="button" data-k="next" data-v="1">${T(['Create a new exam', '新しい試験を作成'])}</button></div>` : '');
+          `<p class="answer" role="status">${done ? T([`Score: ${score} out of 3`, `自動採点：3問中${score}問正解`]) : T(['Answer all three questions to see your score.', '3問すべて答えると採点されます。'])}</p>` + (done ? `<div class="qs"><button type="button" data-k="next" data-v="1">${T(['Create a new exam', '新しい試験を作成'])}</button></div>` : '');
       },
       set: (s, k, v) => { if (k === 'next') { s.set++; s.a = {}; } else if (k === 'topic') { s.topic = v; s.a = {}; } else s.a[k.slice(1)] = v; } },
     ride: { live: 1, s: { from: 0, to: 2, at: 1 },
@@ -65,7 +65,7 @@
       out: s => {
         if (s.from === s.to) return `<p class="answer">${T(['Choose two different places.', '異なる場所を選んでください。'])}</p>`;
         const t = 480 + s.at * 30, way = drivers.filter(d => { const a = d[2].indexOf(s.from), b = d[2].indexOf(s.to); return a >= 0 && b > a; }).sort((a, b) => Math.abs(a[1] - t) - Math.abs(b[1] - t)), ok = way.filter(d => Math.abs(d[1] - t) <= 30), show = ok.length ? ok : way;
-        const head = ok.length ? T([ok.length === 1 ? '1 driver is going your way.' : `${ok.length} drivers are going your way.`, `同じ方向の運転者が${ok.length}人います。`]) : way.length ? T(['Nobody leaves within 30 minutes, but this is close.', '30分以内の便はありませんが、近い時間の候補があります。']) : T(['Nobody is driving that way yet. Try another route.', 'この経路の運転者はまだいません。別の経路をお試しください。']);
+        const head = ok.length ? T([ok.length === 1 ? '1 matching driver found.' : `${ok.length} matching drivers found.`, `同じ方向の運転者が${ok.length}人います。`]) : way.length ? T(['No departures within 30 minutes. Closest options:', '30分以内の便はありませんが、近い時間の候補があります。']) : T(['No drivers available on this route. Please select another.', 'この経路の運転者はまだいません。別の経路をお試しください。']);
         return `<p class="answer">${head}</p>` + show.map(d => { const a = d[2].indexOf(s.from), b = d[2].indexOf(s.to); return `<div class="ride"><p><span>${d[0]}</span><span>${clock(d[1])}</span></p><div class="stops">${d[2].map((p, i) => `<span${i >= a && i <= b ? ' class="on"' : ''}>${T(places[p])}</span>`).join('')}</div></div>`; }).join('');
       } },
     nikkei: { s: { w: 20 },
@@ -92,7 +92,7 @@
         return chart({ n: past + 30, lo: 85, hi: 155, label: T(['Past price and forecast', '過去の価格と予測']), band,
           series: [{ name: T(['Past price', '過去の価格']), color: '#3987e5', vals: hist }, { name: T(['Forecast', '予測']), color: '#d97a1e', vals: f, from: past - 1, w: 3, dash: 1 }],
           extra: `<span><i style="background:#4d3833;height:12px;vertical-align:-1px"></i>${T(['Likely range', '予測範囲'])}</span>`,
-          text: s.m ? T(['SARIMA follows both the trend and the repeating pattern.', 'SARIMAは、トレンドと周期的な動きの両方を予測します。']) : T(['ARIMA follows the trend, but misses the repeating pattern.', 'ARIMAはトレンドを予測しますが、周期的な動きは捉えられません。']) });
+          text: s.m ? T(['SARIMA models both the trend and the seasonal pattern.', 'SARIMAは、トレンドと周期的な動きの両方を予測します。']) : T(['ARIMA models the overall trend but not the seasonal pattern.', 'ARIMAはトレンドを予測しますが、周期的な動きは捉えられません。']) });
       } }
   };
 
