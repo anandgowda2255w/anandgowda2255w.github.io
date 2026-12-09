@@ -122,6 +122,31 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
     </div></div></div>
   </article>
   <article class="scroll">
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="稲" aria-hidden="true"></b><span><span lang="en">Rice-paddy carbon credit MRV</span><span lang="ja">衛星データ×AI カーボンクレジットMRV</span><span class="res"><span lang="en">Satellite radar checks each farmer's drainage claim</span><span lang="ja">農家の中干し申告を衛星レーダーで検証</span></span></span><small><span lang="en">Personal project, 2026</span><span lang="ja">個人開発、2026年</span></small></button></h3>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">Draining rice paddies for longer cuts methane, and Japan's J-Credit scheme pays farmers for it. Proving the drainage really happened is the hard part: today it relies on paperwork and photos, which are slow to audit.</span><span lang="ja">水田の中干しを延長するとメタン排出が減り、J-クレジットとして農家の収入になります。難しいのは「本当に実施したか」の証明で、現在は書類と写真に頼っており、検証に時間がかかります。</span></p>
+        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+        <ul>
+          <li><span lang="en">Compares the declared drainage dates with Sentinel-1 radar, which sees through rainy-season clouds, and marks each field verified, suspicious or insufficient data</span><span lang="ja">申告された中干し日程を、梅雨の雲も透過するSentinel-1衛星レーダーと照合し、圃場ごとに「検証済み・要確認・データ不足」を判定します</span></li>
+          <li><span lang="en">Checks that each photo's GPS position is inside the field and its date is inside the drainage period</span><span lang="ja">写真のGPS位置が圃場内か、撮影日が中干し期間内かを確認します</span></li>
+          <li><span lang="en">Estimates the CO₂ reduction with an uncertainty range from 1,000 Monte Carlo runs, and logs every change for audit</span><span lang="ja">CO₂削減量をモンテカルロ法（1,000回）による不確実性の幅付きで推計し、すべての変更を監査ログに記録します</span></li>
+          <li><span lang="en">Dashboard and map for the aggregator; a simple Japanese mobile page with voice input for farmers</span><span lang="ja">事業者向けにダッシュボードと地図、農家向けに音声入力対応のシンプルなスマホ画面を用意しました</span></li>
+          <li><span lang="en">A local LLM assistant answers from the system's own data and cites J-Credit documents by page</span><span lang="ja">ローカルLLMのアシスタントが、システムのデータをもとに回答し、J-クレジット文書をページ番号付きで引用します</span></li>
+        </ul>
+        <p class="tech">Python, FastAPI, PostgreSQL, React, TypeScript, MapLibre, Sentinel-1, Ollama, Docker</p>
+        <p class="repo"><a href="https://github.com/anandgowda2255w/green-carbon-mrv" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
+      </div>
+      <div class="demo" data-demo="mrv">
+        <h4><span lang="en">Check a field</span><span lang="ja">圃場を検証する</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with made-up fields and a teaching model, not an official J-Credit calculation.</span><span lang="ja">簡易例です。圃場は架空で、推計は学習用モデルです（J-クレジットの正式な算定ではありません）。</span></p>
+      </div>
+    </div></div></div>
+  </article>
+  <article class="scroll">
     <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="試" aria-hidden="true"></b><span><span lang="en">Exam management platform</span><span lang="ja">試験管理システム</span><span class="res"><span lang="en">From exam creation to automatic scoring</span><span lang="ja">試験作成から自動採点まで</span></span></span><small><span lang="en">Nichi-In team project, 2026</span><span lang="ja">社内チーム開発、2026年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
@@ -286,7 +311,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
 
 <div class="run" aria-hidden="true"><svg viewBox="0 0 48 42"><path class="sc" d="M27 13C20 8 12 13 2 7c4 7 14 10 24 9z"/><g class="leg a"><path d="M17 24l7 7-4 9h5"/></g><g class="leg b"><path d="M17 24l7 7-4 9h5"/></g><path class="bd" d="M27 15 17 24"/><path class="am" d="M25 16 7 19M25 18 9 24"/><circle cx="31" cy="10" r="5.5"/></svg></div>
 <script src="scene.js"></script>
-<script src="demos.js"></script>
+<script src="demos.js?v=2"></script>
 <script src="script.js"></script>
 </body>
 </html>

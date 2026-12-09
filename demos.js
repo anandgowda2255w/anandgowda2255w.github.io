@@ -61,6 +61,19 @@
       check: [[['Registration number check digit does not match: OCR misread a digit. Flagged for review.', '登録番号のチェックディジットが一致しません。OCRの読み違いのため、確認が必要です。'], ['Registration number check digit does not match: OCR misread a digit. Flagged for review.', '登録番号のチェックディジットが一致しません。OCRの読み違いのため、確認が必要です。']]] }
   ];
 
+
+  // Paddy MRV: three made-up fields. Day 0 = June 1. Radar passes: [day, flooded?].
+  const md = n => { const m = n < 30 ? 6 : 7, dd = n < 30 ? n + 1 : n - 29; return document.documentElement.lang === 'ja' ? `${m}月${dd}日` : `${['', '', '', '', '', '', 'Jun', 'Jul'][m]} ${dd}`; };
+  const fields = [
+    { id: 'N-01', ha: 2.4, dec: [17, 31], obs: [[1, 1], [7, 1], [13, 1], [19, 0], [25, 0], [31, 0], [37, 1], [43, 1]], st: 0,
+      photo: [['Photo on Jun 24: inside the field, inside the period.', '6月24日の写真：圃場内・期間内です。'], 1] },
+    { id: 'N-02', ha: 1.8, dec: [14, 32], obs: [[1, 1], [7, 1], [13, 1], [19, 1], [25, 1], [31, 1], [37, 1], [43, 1]], st: 1,
+      photo: [['Photo GPS is 180 m outside the field.', '写真のGPS位置が圃場から180m外れています。'], 0] },
+    { id: 'N-03', ha: 0.6, dec: [16, 30], obs: [[7, 1], [37, 1]], st: 2,
+      photo: [['Photo has no GPS data, so it cannot be checked.', '写真にGPS情報がないため、確認できません。'], 2] }
+  ];
+  const ST = [['Verified', '検証済み', '#8fe0bb'], ['Suspicious', '要確認', '#f0452e'], ['Insufficient data', 'データ不足', '#d9a441']];
+
   const demos = {
     doc: { live: 1, s: { d: 0, m: 1 },
       ui: s => opts('d', papers.map(p => p.name), s.d, 1) + opts('m', [['Rules only', 'ルールのみ'], ['LLM (tool calling)', 'LLM（Tool Calling）']], s.m, 1),
@@ -70,6 +83,26 @@
           `<p class="answer">${T([`${ok} of 10 fields correct`, `10項目中${ok}項目が正解`])}</p>` +
           `<div class="fx">${F.map((f, i) => `<span>${T(f)}</span><span>${got[i] ?? '—'}</span><b class="${got[i] === p.truth[i] ? 'good' : 'bad'}">${got[i] === p.truth[i] ? '✓' : '✗'}</b>`).join('')}</div>` +
           `<p class="call">${T(p.check[0][s.m])}</p>`;
+      } },
+    mrv: { live: 1, s: { f: 0 },
+      ui: s => opts('f', fields.map(f => f.id), s.f, 1),
+      out: s => {
+        const f = fields[s.f], W = 400, X = n => 8 + n / 45 * (W - 16), st = ST[f.st];
+        const svg = `<svg viewBox="0 0 ${W} 74" role="img" aria-label="${T(['Declared drainage and radar observations', '申告された中干し期間と衛星レーダー観測'])}">` +
+          `<rect x="${X(f.dec[0])}" y="6" width="${X(f.dec[1]) - X(f.dec[0])}" height="38" fill="#d97a1e" opacity=".25"/>` +
+          `<path stroke="#2a3c6e" d="M8 25H${W - 8}"/>` +
+          f.obs.map(([n, w]) => `<circle cx="${X(n)}" cy="25" r="7" fill="${w ? '#3987e5' : '#c9a36b'}"/>`).join('') +
+          [0, 14, 30, 44].map(n => `<text x="${X(n)}" y="66" fill="#9aa6c8" font-size="12" text-anchor="middle">${md(n)}</text>`).join('') + '</svg>';
+        const days = f.dec[1] - f.dec[0] + 1, t = 1.30 * f.ha * (days - 7) * 28 / 1000;
+        const why = [
+          [`Radar shows the field dry from ${md(19)} to ${md(31)}, matching the declared dates.`, `衛星レーダーで${md(19)}〜${md(31)}の落水を確認し、申告日程と一致しました。`],
+          [`Radar shows the field flooded on ${md(19)}, ${md(25)} and ${md(31)}, inside the declared drainage period.`, `申告された中干し期間中の${md(19)}・${md(25)}・${md(31)}に、衛星レーダーで湛水を検出しました。`],
+          ['Only 2 valid radar passes: the field is too small for reliable readings.', '有効な観測が2回のみです。圃場が小さく、十分な判定ができません。']][f.st];
+        return svg + `<p class="key"><span><i style="background:#d97a1e;opacity:.5"></i>${T(['Declared drainage', '申告された中干し'])}</span><span><i style="background:#3987e5"></i>${T(['Radar: flooded', 'レーダー：湛水'])}</span><span><i style="background:#c9a36b"></i>${T(['Radar: dry', 'レーダー：落水'])}</span></p>` +
+          `<p class="answer"><b style="color:${st[2]}">${T(st)}</b> · ${f.ha} ha · ${T([`${days} days declared`, `申告${days}日間`])}</p>` +
+          `<p class="call">${T(why)}</p><p class="call">${T(f.photo[0])}</p>` +
+          (f.st ? `<p class="read">${T(['Left out of the report until the aggregator reviews it.', '事業者が確認するまで、レポートには含めません。'])}</p>`
+                : `<p class="read">${T([`Estimated reduction: ${t.toFixed(2)} t CO₂e (range ${(t * .76).toFixed(2)}–${(t * 1.39).toFixed(2)}) against a 7-day usual drainage.`, `推計削減量：${t.toFixed(2)} t-CO₂e（範囲 ${(t * .76).toFixed(2)}〜${(t * 1.39).toFixed(2)}）。通常の中干し7日間との比較です。`])}</p>`);
       } },
     rag: { live: 1, s: { q: 0, off: 0 },
       ui: s => opts('q', docs.map(d => d.q), s.q) + `<label><input type="checkbox" name="off"${s.off ? ' checked' : ''}>${T(['Turn off the first AI provider', '1つ目のAIサービスを停止する'])}</label>`,
