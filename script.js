@@ -33,7 +33,7 @@ const skills = [
   { k: '水', n: 'Water', c: '#5cc4e6', t: ['Data analysis', 'データ分析'], d: ['Pandas, NumPy, Power BI, Streamlit, statsmodels'] },
   { k: '火', n: 'Fire', c: '#ff7a45', t: ['Generative AI', '生成AI'], d: ['Tool calling, RAG, LangChain, LangGraph, Ollama, MCP'] },
   { k: '風', n: 'Wind', c: '#8fe0bb', t: ['Web and backend', 'Web・バックエンド'], d: ['Python, FastAPI, Django, Node.js, Express, React'] },
-  { k: '空', n: 'Void', c: '#b59bff', t: ['Languages', '語学'], d: ['Japanese (JLPT N3, studying for N2), English (business level), Kannada (native)', '日本語（JLPT N3合格、N2学習中）、英語（ビジネスレベル）、カンナダ語（母語）'] }
+  { k: '空', n: 'Void', c: '#b59bff', t: ['Languages', '語学'], d: ['Japanese (JLPT N3 passed; N2 taken December 2026, awaiting result), English (business level), Kannada (native)', '日本語（JLPT N3合格、2026年12月N2受験済み・結果待ち）、英語（ビジネスレベル）、カンナダ語（母語）'] }
 ];
 let el = 2, t0 = 0;
 function showSkill() {

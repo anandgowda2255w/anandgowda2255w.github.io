@@ -21,7 +21,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
 </head>
 <body>
 <!-- Text appears twice, in lang="en" and lang="ja". The page shows one at a time. -->
-<div class="intro" aria-hidden="true"><div><b>忍</b></div><div><b>忍</b></div><i></i></div>
+<div class="intro" aria-hidden="true"><div><b data-k="忍"></b></div><div><b data-k="忍"></b></div><i></i></div>
 
 <header class="bar">
   <a class="name" href="#top">Anand Nagaraju</a>
@@ -50,7 +50,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
   <h2 class="cut"><span lang="en">Projects</span><span lang="ja">開発実績</span></h2>
   <!-- To add a project, copy one <article> block and change the text. -->
   <article class="scroll open">
-    <h3><button type="button" aria-expanded="true"><b class="kanji" aria-hidden="true">問</b><span><span lang="en">Manufacturing data AI assistant</span><span lang="ja">製造データ分析AIアシスタント</span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
+    <h3><button type="button" aria-expanded="true"><b class="kanji" data-k="問" aria-hidden="true"></b><span><span lang="en">Manufacturing data AI assistant</span><span lang="ja">製造データ分析AIアシスタント</span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
         <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
@@ -66,6 +66,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
       </div>
       <div class="demo">
         <h4><span lang="en">Try a question</span><span lang="ja">質問してみる</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
         <div class="qs" id="qs"></div>
         <div id="out" aria-live="polite"></div>
         <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。数値はサンプルです。</span></p>
@@ -73,7 +74,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
     </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">索</b><span><span lang="en">Document search and question answering</span><span lang="ja">RAG型AI検索・質問応答システム</span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="索" aria-hidden="true"></b><span><span lang="en">Document search and question answering</span><span lang="ja">RAG型AI検索・質問応答システム</span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
         <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
@@ -88,13 +89,14 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
       </div>
       <div class="demo" data-demo="rag">
         <h4><span lang="en">Search the manuals</span><span lang="ja">マニュアルを検索</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
         <div class="ui"></div>
         <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
       </div>
     </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">試</b><span><span lang="en">Exam management platform</span><span lang="ja">試験管理システム</span></span><small><span lang="en">Nichi-In team project, 2026</span><span lang="ja">社内チーム開発、2026年</span></small></button></h3>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="試" aria-hidden="true"></b><span><span lang="en">Exam management platform</span><span lang="ja">試験管理システム</span></span><small><span lang="en">Nichi-In team project, 2026</span><span lang="ja">社内チーム開発、2026年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
         <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
@@ -109,13 +111,14 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
       </div>
       <div class="demo" data-demo="exam">
         <h4><span lang="en">Take a short exam</span><span lang="ja">ミニ試験を受ける</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
         <div class="ui"></div>
         <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
       </div>
     </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">乗</b><span><span lang="en">Carpool matching</span><span lang="ja">相乗りマッチングシステム</span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="乗" aria-hidden="true"></b><span><span lang="en">Carpool matching</span><span lang="ja">相乗りマッチングシステム</span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
         <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
@@ -130,13 +133,14 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
       </div>
       <div class="demo" data-demo="ride">
         <h4><span lang="en">Find a ride</span><span lang="ja">相乗りを探す</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
         <div class="ui"></div>
         <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
       </div>
     </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">株</b><span><span lang="en">Nikkei 225 analysis</span><span lang="ja">日経225データ分析</span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="株" aria-hidden="true"></b><span><span lang="en">Nikkei 225 analysis</span><span lang="ja">日経225データ分析</span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
         <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
@@ -151,13 +155,14 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
       </div>
       <div class="demo" data-demo="nikkei">
         <h4><span lang="en">Find the trend</span><span lang="ja">トレンドを見つける</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
         <div class="ui"></div>
         <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
       </div>
     </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">球</b><span><span lang="en">IPL cricket dashboard</span><span lang="ja">IPLクリケット分析ダッシュボード</span></span><small><span lang="en">Zidio internship, 2024</span><span lang="ja">Zidio インターンシップ、2024年</span></small></button></h3>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="球" aria-hidden="true"></b><span><span lang="en">IPL cricket dashboard</span><span lang="ja">IPLクリケット分析ダッシュボード</span></span><small><span lang="en">Zidio internship, 2024</span><span lang="ja">Zidio インターンシップ、2024年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
         <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
@@ -172,13 +177,14 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
       </div>
       <div class="demo" data-demo="ipl">
         <h4><span lang="en">Compare the teams</span><span lang="ja">チームを比べる</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
         <div class="ui"></div>
         <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
       </div>
     </div></div></div>
   </article>
   <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" aria-hidden="true">予</b><span><span lang="en">Financial forecasting</span><span lang="ja">金融時系列データの予測</span></span><small><span lang="en">ITC Infotech internship, 2024</span><span lang="ja">ITC Infotech インターンシップ、2024年</span></small></button></h3>
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="予" aria-hidden="true"></b><span><span lang="en">Financial forecasting</span><span lang="ja">金融時系列データの予測</span></span><small><span lang="en">ITC Infotech internship, 2024</span><span lang="ja">ITC Infotech インターンシップ、2024年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
         <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
@@ -193,6 +199,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
       </div>
       <div class="demo" data-demo="fore">
         <h4><span lang="en">Make a forecast</span><span lang="ja">予測してみる</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
         <div class="ui"></div>
         <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
       </div>
@@ -203,11 +210,18 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
 <section id="skills">
   <div class="wrap">
     <h2 class="cut"><span lang="en">Skills</span><span lang="ja">スキル</span></h2>
-    <p class="sub"><span lang="en">Select an element to view the related skills.</span><span lang="ja">要素を選択すると、関連するスキルを表示します。</span></p>
-    <div class="elements" id="elements"></div>
+    <p class="sub js-only"><span lang="en">Select an element to view the related skills.</span><span lang="ja">要素を選択すると、関連するスキルを表示します。</span></p>
+    <dl class="skill-list nojs">
+      <dt><span lang="en">Generative AI</span><span lang="ja">生成AI</span></dt><dd>Tool calling, RAG, LangChain, LangGraph, Ollama, MCP</dd>
+      <dt><span lang="en">Web and backend</span><span lang="ja">Web・バックエンド</span></dt><dd>Python, FastAPI, Django, Node.js, Express, React</dd>
+      <dt><span lang="en">Databases</span><span lang="ja">データベース</span></dt><dd>PostgreSQL, pgvector, MySQL, MongoDB, SQLite</dd>
+      <dt><span lang="en">Data analysis</span><span lang="ja">データ分析</span></dt><dd>Pandas, NumPy, Power BI, Streamlit, statsmodels</dd>
+      <dt><span lang="en">Languages</span><span lang="ja">語学</span></dt><dd><span lang="en">Japanese (JLPT N3 passed; N2 taken December 2026, awaiting result), English (business level), Kannada (native)</span><span lang="ja">日本語（JLPT N3合格、2026年12月N2受験済み・結果待ち）、英語（ビジネスレベル）、カンナダ語（母語）</span></dd>
+    </dl>
+    <div class="elements js-only" id="elements"></div>
   </div>
-  <canvas id="slash" aria-hidden="true"></canvas>
-  <div class="wrap tech-out" id="techOut" aria-live="polite"></div>
+  <canvas id="slash" class="js-only" aria-hidden="true"></canvas>
+  <div class="wrap tech-out js-only" id="techOut" aria-live="polite"></div>
 </section>
 
 <section class="wrap" id="experience">
@@ -216,6 +230,7 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
     <div class="katana" aria-hidden="true"><i></i><u></u><b></b></div>
     <ul>
       <li><h3><span lang="en">Bilingual Engineer</span><span lang="ja">バイリンガルエンジニア</span></h3><p><span lang="en">Nichi-In Software Solutions, August 2025 to now</span><span lang="ja">日印ソフトウェア、2025年8月〜現在</span></p></li>
+      <li><h3><span lang="en">Japanese-Language Proficiency Test (JLPT)</span><span lang="ja">日本語能力試験（JLPT）</span></h3><p><span lang="en">N3 passed, July 2026. N2 taken December 2026, awaiting result</span><span lang="ja">N3 合格（2026年7月）／ N2 受験済み（2026年12月、結果待ち）</span></p></li>
       <li><h3><span lang="en">Bachelor's degree, Mathematics and Computer Science</span><span lang="ja">数学・コンピュータサイエンス専攻 学士</span></h3><p><span lang="en">Nrupathunga University, graduated July 2025</span><span lang="ja">ヌルパトゥンガ大学、2025年7月卒業</span></p></li>
       <li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p><span lang="en">Zidio Development, completed February 2025</span><span lang="ja">Zidio Development、2025年2月修了</span></p></li>
       <li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p><span lang="en">ITC Infotech, August 2024</span><span lang="ja">ITC Infotech、2024年8月修了</span></p></li>
