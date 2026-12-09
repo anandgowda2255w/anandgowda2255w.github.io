@@ -107,6 +107,11 @@ code{font:.95em ui-monospace,Consolas,monospace;color:var(--water);overflow-wrap
 .demo select{display:block;width:100%;font:inherit;color:inherit;background:#1c2b58;border:0;padding:9px 10px}
 .demo input[type=range]{display:block;width:100%;height:30px;accent-color:var(--water)}
 .demo input[type=checkbox]{width:18px;height:18px;margin-right:8px;vertical-align:-3px;accent-color:var(--water)}
+.ocrtext{white-space:pre-wrap;font:.9rem/1.5 ui-monospace,Consolas,monospace;background:#0c1430;padding:10px 12px;margin:6px 0 14px;color:var(--mute)}
+.fx{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;margin-bottom:10px;font-size:.95rem}
+.fx span:nth-child(3n+1){color:var(--mute)}
+.fx b.good{color:#8fe0bb}
+.fx b.bad{color:#ff9d8a}
 .hit-text{padding:10px 0;border-top:1px solid var(--line);line-height:1.45}
 .hit-text small{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;color:var(--mute)}
 .hit-text:first-child{border:0}

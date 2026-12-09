@@ -48,7 +48,29 @@
   const teams = [['Tigers', 'タイガース'], ['Falcons', 'ファルコンズ'], ['Sharks', 'シャークス'], ['Wolves', 'ウルブズ']];
   const stats = [[[9, 6, 8, 5], [172, 158, 166, 149], [6.4, 5.8, 6.1, 5.2]], [[7, 10, 6, 5], [164, 181, 155, 152], [5.9, 6.9, 5.5, 5.6]], [[6, 8, 4, 10], [160, 170, 148, 184], [5.6, 6.2, 5.1, 7.1]]];
 
+  // Document extraction: two made-up scans, what OCR read, and what each mode extracted.
+  const F = [['Type', '書類種別'], ['Number', '書類番号'], ['Issued', '発行日'], ['Due', '支払期限'], ['Vendor', '発行元'], ['Reg. no.', '登録番号'], ['Customer', '宛先'], ['Subtotal', '小計'], ['Tax', '消費税'], ['Total', '合計']];
+  const papers = [
+    { name: ['Invoice', '請求書'], ocr: '請 求 書\n請求書番号: INV-202611-687\n発行日 令和8年11月18日\n株式会社中央システム 御中\n株式会社北斗精工 登録番号: T5419283276483\n小計 ¥550,300\n消 費 祝 (10%) 55.030\n合計 ¥605,330-\nお支払期限 令和8年12月31日',
+      truth: ['請求書', 'INV-202611-687', '2026-11-18', '2026-12-31', '株式会社北斗精工', 'T5419283276483', '株式会社中央システム', '¥550,300', '¥55,030', '¥605,330'],
+      rules: { 3: null, 8: null }, llm: {},
+      check: [[['Subtotal + tax does not equal the total: the tax was not read.', '小計＋消費税が合計と一致しません（消費税を読み取れていません）。'], ['Subtotal + tax = total. Ready to approve.', '小計＋消費税＝合計。承認できます。']]] },
+    { name: ['Quotation', '見積書'], ocr: '御 見 積 書\n見積番号 Q-202610-112\nR8.10.5\n株式会社さくら物流 様\n株式会社みなと電機\n登録番号 T7020001077782\n小計 186,000\n消費税 18,600\n合計金額 ¥204,600\n有効期限 2026年11月4日',
+      truth: ['見積書', 'Q-202610-112', '2026-10-05', '2026-11-04', '株式会社みなと電機', 'T7020001077752', '株式会社さくら物流', '¥186,000', '¥18,600', '¥204,600'],
+      rules: { 3: null, 5: 'T7020001077782' }, llm: { 5: 'T7020001077782' },
+      check: [[['Registration number check digit does not match: OCR misread a digit. Flagged for review.', '登録番号のチェックディジットが一致しません。OCRの読み違いのため、確認が必要です。'], ['Registration number check digit does not match: OCR misread a digit. Flagged for review.', '登録番号のチェックディジットが一致しません。OCRの読み違いのため、確認が必要です。']]] }
+  ];
+
   const demos = {
+    doc: { live: 1, s: { d: 0, m: 1 },
+      ui: s => opts('d', papers.map(p => p.name), s.d, 1) + opts('m', [['Rules only', 'ルールのみ'], ['LLM (tool calling)', 'LLM（Tool Calling）']], s.m, 1),
+      out: s => {
+        const p = papers[s.d], over = s.m ? p.llm : p.rules, got = p.truth.map((v, i) => i in over ? over[i] : v), ok = got.filter((v, i) => v === p.truth[i]).length;
+        return `<p class="call">${T(['What OCR read from the scan:', 'OCRで読み取った文字:'])}</p><pre class="ocrtext">${p.ocr}</pre>` +
+          `<p class="answer">${T([`${ok} of 10 fields correct`, `10項目中${ok}項目が正解`])}</p>` +
+          `<div class="fx">${F.map((f, i) => `<span>${T(f)}</span><span>${got[i] ?? '—'}</span><b class="${got[i] === p.truth[i] ? 'good' : 'bad'}">${got[i] === p.truth[i] ? '✓' : '✗'}</b>`).join('')}</div>` +
+          `<p class="call">${T(p.check[0][s.m])}</p>`;
+      } },
     rag: { live: 1, s: { q: 0, off: 0 },
       ui: s => opts('q', docs.map(d => d.q), s.q) + `<label><input type="checkbox" name="off"${s.off ? ' checked' : ''}>${T(['Turn off the first AI provider', '1つ目のAIサービスを停止する'])}</label>`,
       out: s => { const d = docs[s.q]; return `<p class="answer" style="margin-top:16px">${T(d.a)}</p><p class="call">${s.off ? T(['Groq is unavailable, so Gemini wrote this answer.', 'Groqが停止中のため、Geminiが回答しました。']) : T(['Groq wrote this answer from the passages below.', '以下の内容をもとに、Groqが回答しました。'])}</p><div>${d.hits.map((h, i) => `<p class="hit-text${i ? '' : ' best'}">${T(h[1])}<small><span>${T(h[0])}</span><span>${h[2]}% ${T(['match', '一致'])}</span></small></p>`).join('')}</div>`; } },

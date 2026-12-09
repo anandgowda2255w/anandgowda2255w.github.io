@@ -75,6 +75,30 @@ var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('
     </div></div></div>
   </article>
   <article class="scroll">
+    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="票" aria-hidden="true"></b><span><span lang="en">Japanese document AI extractor</span><span lang="ja">日本語業務文書AI抽出システム</span></span><small><span lang="en">Personal project, 2026</span><span lang="ja">個人開発、2026年</span></small></button></h3>
+    <div class="body"><div><div class="split">
+      <div>
+        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+        <p><span lang="en">Typing the details of invoices and quotations from PDFs and scans by hand is slow, and mistakes are easy to miss.</span><span lang="ja">請求書や見積書の内容をPDFやスキャン画像から手入力するのは時間がかかり、入力ミスにも気づきにくくなります。</span></p>
+        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+        <ul>
+          <li><span lang="en">Reads PDFs and scanned images with OCR, then an LLM fills in ten fields through tool calling</span><span lang="ja">OCRで文字を読み取り、LLMがTool Callingで10項目を抽出します</span></li>
+          <li><span lang="en">Checks every value: Japanese era dates, subtotal + tax = total, and the registration number's check digit</span><span lang="ja">和暦の変換、小計＋消費税＝合計の検算、登録番号のチェックディジットで値を検証します</span></li>
+          <li><span lang="en">Shows problems on a review screen; documents with errors cannot be approved</span><span lang="ja">確認・修正画面で問題を表示し、エラーが残る文書は承認できません</span></li>
+          <li><span lang="en">Works with any LLM from one API key; on scans, accuracy rose from 88% (rules) to 95% (LLM)</span><span lang="ja">1つのAPIキーで任意のLLMを利用でき、スキャン画像の正解率は88%（ルール）から95%（LLM）に向上しました</span></li>
+        </ul>
+        <p class="tech">Python, FastAPI, Tesseract OCR, LLM tool calling, React, TypeScript, BGE-M3</p>
+        <p class="repo"><a href="https://github.com/anandgowda2255w/jp-doc-ai-extractor" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
+      </div>
+      <div class="demo" data-demo="doc">
+        <h4><span lang="en">Extract a scanned document</span><span lang="ja">スキャン文書から抽出</span></h4>
+        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+        <div class="ui"></div>
+        <p class="note"><span lang="en">Simplified example with made-up documents.</span><span lang="ja">簡易例です。文書は架空のものです。</span></p>
+      </div>
+    </div></div></div>
+  </article>
+  <article class="scroll">
     <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="索" aria-hidden="true"></b><span><span lang="en">Document search and question answering</span><span lang="ja">RAG型AI検索・質問応答システム</span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
     <div class="body"><div><div class="split">
       <div>
