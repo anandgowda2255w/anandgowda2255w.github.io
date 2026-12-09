@@ -199,3 +199,4 @@ html[data-still] *,html[data-still] *::before{animation:none!important;transitio
 html[data-still] .intro{display:none}
 html[data-still]{scroll-behavior:auto}
 .res{display:block;font-size:.98rem;font-weight:500;color:var(--water);margin-top:2px}
+.dawn h2::after{margin-left:auto;margin-right:auto}
