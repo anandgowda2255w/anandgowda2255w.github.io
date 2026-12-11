@@ -166,5 +166,12 @@ function setLang(l) {
   document.title = l === 'ja' ? 'アーナンド・ナーガラージュ | AI・Pythonバックエンドエンジニア' : 'Anand Nagaraju, AI and Python backend engineer';
   answer(); renderDemos(); showSkill(); stillLabel(); onScroll();
 }
-$('#lang').onclick = () => { const l = ja() ? 'en' : 'ja'; try { localStorage.setItem('lang', l); } catch (e) {} setLang(l); };
+$('#lang').onclick = () => {
+  const language = ja() ? 'en' : 'ja';
+  const url = new URL(location.href);
+  url.searchParams.set('lang', language);
+  history.replaceState(history.state, '', url);
+  try { localStorage.setItem('lang', language); } catch (e) {}
+  setLang(language);
+};
 setLang(root.lang);
