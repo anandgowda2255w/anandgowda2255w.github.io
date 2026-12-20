@@ -1,317 +1,283 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+
+<html data-lang="en" lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Anand Nagaraju, AI and Python backend engineer</title>
-<meta name="description" content="Bilingual software engineer specializing in generative AI and Python backend development.">
-<meta property="og:title" content="Anand Nagaraju, AI and Python backend engineer">
-<meta property="og:description" content="Bilingual software engineer specializing in generative AI and Python backend development.">
-<meta name="theme-color" content="#080c1c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Cpath d='M0-15 4-4 15 0 4 4 0 15-4 4-15 0-4-4z' fill='%23f0452e'/%3E%3Ccircle r='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<meta content="Bilingual software engineer specializing in generative AI and Python backend development." name="description"/>
+<meta content="Anand Nagaraju, AI and Python backend engineer" property="og:title"/>
+<meta content="Bilingual software engineer specializing in generative AI and Python backend development." property="og:description"/>
+<meta content="#080c1c" name="theme-color"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Cpath d='M0-15 4-4 15 0 4 4 0 15-4 4-15 0-4-4z' fill='%23f0452e'/%3E%3Ccircle r='2.5' fill='%23fff'/%3E%3C/svg%3E" rel="icon"/>
 <script>
 (function(){var r=document.documentElement,q=new URLSearchParams(location.search).get('lang'),s;try{s=localStorage.getItem('lang')}catch(e){}
 var l=q||s||((navigator.language||'').indexOf('ja')===0?'ja':'en');l=l==='ja'?'ja':'en';r.lang=l;r.dataset.lang=l;r.classList.add('js');
 var m;try{m=localStorage.getItem('motion')}catch(e){}if(m?m==='off':matchMedia('(prefers-reduced-motion:reduce)').matches)r.dataset.still=''})();
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reggae+One&family=Yuji+Boku&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Reggae+One&amp;family=Yuji+Boku&amp;family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="styles.css?v=3" rel="stylesheet"/>
 </head>
-<body>
+<body><a class="skip" href="#projects"><span lang="en">Skip to projects</span><span lang="ja">開発実績へ移動</span></a>
 <!-- Text appears twice, in lang="en" and lang="ja". The page shows one at a time. -->
-<div class="intro" aria-hidden="true"><div><b data-k="忍"></b></div><div><b data-k="忍"></b></div><i></i></div>
-
+<div aria-hidden="true" class="intro"><div><b data-k="忍"></b></div><div><b data-k="忍"></b></div><i></i></div>
 <header class="bar">
-  <a class="name" href="#top">Anand Nagaraju</a>
-  <nav aria-label="Sections">
-    <a href="#projects"><span lang="en">Projects</span><span lang="ja">開発実績</span></a>
-    <a href="#skills"><span lang="en">Skills</span><span lang="ja">スキル</span></a>
-    <a href="#experience"><span lang="en">Experience</span><span lang="ja">経歴</span></a>
-    <a href="#contact"><span lang="en">Contact</span><span lang="ja">連絡先</span></a>
-  </nav>
-  <button id="still" class="ctl" type="button"></button>
-  <button id="lang" class="ctl" type="button"><span lang="en"><span class="keep" lang="ja">日本語</span></span><span lang="ja"><span class="keep" lang="en">English</span></span></button>
+<a class="name" href="#top">Anand Nagaraju</a>
+<nav aria-label="Sections">
+<a href="#projects"><span lang="en">Projects</span><span lang="ja">開発実績</span></a>
+<a href="#skills"><span lang="en">Skills</span><span lang="ja">スキル</span></a>
+<a href="#experience"><span lang="en">Experience</span><span lang="ja">経歴</span></a>
+<a href="#contact"><span lang="en">Contact</span><span lang="ja">連絡先</span></a>
+<a download="" href="files/Anand-Nagaraju-EN.pdf" lang="en">Résumé ↓</a><a download="" href="files/Anand-Nagaraju-JA.pdf" lang="ja">履歴書 ↓</a></nav>
+<button class="ctl" id="still" type="button"></button>
+<button class="ctl" id="lang" type="button"><span lang="en"><span class="keep" lang="ja">日本語</span></span><span lang="ja"><span class="keep" lang="en">English</span></span></button>
 </header>
-
 <section class="hero" id="top">
-  <canvas id="scene" aria-hidden="true"></canvas>
-  <div class="hero-text">
-    <h1><span lang="en">Anand<br>Nagaraju</span><span lang="ja">アーナンド<br>ナーガラージュ</span></h1>
-    <p><span lang="en">Bilingual software engineer specializing in generative AI and Python backend development. Based in Bengaluru, India.</span><span lang="ja">生成AIとPythonバックエンド開発を専門とする、バイリンガルのソフトウェアエンジニアです。インド・ベンガルール在住。</span></p>
-    <a class="btn" href="#projects"><span lang="en">See my projects</span><span lang="ja">開発実績を見る</span></a>
-  </div>
-  <p class="hint"><span lang="en">Swipe to slice the petals. Tap to throw a shuriken.</span><span lang="ja">なぞって花びらを斬る。タップで手裏剣を投げる。</span></p>
-</section>
+<canvas aria-hidden="true" id="scene"></canvas>
+<div class="hero-text">
+<div class="role"><span lang="en">AI Engineer · Python Backend</span><span lang="ja">AIエンジニア・Pythonバックエンド</span></div><h1><span lang="en">Anand<br/>Nagaraju</span><span lang="ja">アーナンド<br/>ナーガラージュ</span></h1>
+<p><span lang="en">I build tools for Japanese document review, bilingual search and manufacturing analytics.</span><span lang="ja">日本語の帳票処理、日英の文書検索、製造データ分析に取り組んでいます。</span></p><div class="loc"><span lang="en">Bengaluru, India · Japanese JLPT N3 · English</span><span lang="ja">インド・ベンガルール在住 · 日本語能力試験N3合格 · 英語</span></div>
 
+<div class="actions"><a class="btn" href="#projects"><span lang="en">See my projects</span><span lang="ja">開発実績を見る</span></a><a download="" href="files/Anand-Nagaraju-EN.pdf" lang="en">Résumé ↓</a><a download="" href="files/Anand-Nagaraju-JA.pdf" lang="ja">履歴書 ↓</a><a href="https://github.com/anandgowda2255w">GitHub</a><a href="#contact"><span lang="en">Contact</span><span lang="ja">連絡先</span></a></div></div>
+<p class="hint"><span lang="en">Swipe the petals or tap to throw a shuriken.</span><span lang="ja">花びらをなぞるか、タップで手裏剣を投げられます。</span></p>
+</section>
 <main>
-<section class="wrap" id="projects">
-  <h2 class="cut"><span lang="en">Projects</span><span lang="ja">開発実績</span></h2>
-  <!-- To add a project, copy one <article> block and change the text. -->
-  <article class="scroll open">
-    <h3><button type="button" aria-expanded="true"><b class="kanji" data-k="問" aria-hidden="true"></b><span><span lang="en">Manufacturing data AI assistant</span><span lang="ja">製造データ分析AIアシスタント</span><span class="res"><span lang="en">Plain-language answers on OEE, downtime and output</span><span lang="ja">OEE・停止時間・生産実績を自然言語で分析</span></span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Identifying the cause of a machine stoppage or an underperforming line usually requires manual report analysis.</span><span lang="ja">設備が止まった理由や遅れているラインを知るには、レポートを調べたり、詳しい担当者の回答を待ったりする必要があります。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Answers natural-language questions with charts and key figures</span><span lang="ja">普段の言葉で質問すると、グラフ付きで回答します</span></li>
-          <li><span lang="en">Uses a local AI model to select the right analysis: equipment effectiveness (OEE), downtime, production output or ERP data</span><span lang="ja">ローカルLLMが、設備総合効率（OEE）、ダウンタイム、生産実績、ERPデータから適切な分析を選びます</span></li>
-          <li><span lang="en">Protects factory data with read-only database access</span><span lang="ja">データベースは読み取り専用で、データを変更することはありません</span></li>
-          <li><span lang="en">Includes research into connecting the data to Claude and ChatGPT through an MCP server</span><span lang="ja">MCPサーバーによるClaude・ChatGPTとの連携方式も調査・検証しました</span></li>
-        </ul>
-        <p class="tech">Python, FastAPI, Streamlit, PostgreSQL, Ollama, MCP</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/Manufacturing-AI-Assistant" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo">
-        <h4><span lang="en">Try a question</span><span lang="ja">質問してみる</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="qs" id="qs"></div>
-        <div id="out" aria-live="polite"></div>
-        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。数値はサンプルです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="票" aria-hidden="true"></b><span><span lang="en">Japanese document AI extractor</span><span lang="ja">日本語業務文書AI抽出システム</span><span class="res"><span lang="en">Scan accuracy 88% → 95%</span><span lang="ja">スキャン画像の正解率 88% → 95%</span></span></span><small><span lang="en">Personal project, 2026</span><span lang="ja">個人開発、2026年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Typing the details of invoices and quotations from PDFs and scans by hand is slow, and mistakes are easy to miss.</span><span lang="ja">請求書や見積書の内容をPDFやスキャン画像から手入力するのは時間がかかり、入力ミスにも気づきにくくなります。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Reads PDFs and scanned images with OCR, then an LLM fills in ten fields through tool calling</span><span lang="ja">OCRで文字を読み取り、LLMがTool Callingで10項目を抽出します</span></li>
-          <li><span lang="en">Checks every value: Japanese era dates, subtotal + tax = total, and the registration number's check digit</span><span lang="ja">和暦の変換、小計＋消費税＝合計の検算、登録番号のチェックディジットで値を検証します</span></li>
-          <li><span lang="en">Shows problems on a review screen; documents with errors cannot be approved</span><span lang="ja">確認・修正画面で問題を表示し、エラーが残る文書は承認できません</span></li>
-          <li><span lang="en">Works with any LLM from one API key; on scans, accuracy rose from 88% (rules) to 95% (LLM)</span><span lang="ja">1つのAPIキーで任意のLLMを利用でき、スキャン画像の正解率は88%（ルール）から95%（LLM）に向上しました</span></li>
-        </ul>
-        <p class="tech">Python, FastAPI, Tesseract OCR, LLM tool calling, React, TypeScript, BGE-M3</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/jp-doc-ai-extractor" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="doc">
-        <h4><span lang="en">Extract a scanned document</span><span lang="ja">スキャン文書から抽出</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with made-up documents.</span><span lang="ja">簡易例です。文書は架空のものです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="索" aria-hidden="true"></b><span><span lang="en">Document search and question answering</span><span lang="ja">RAG型AI検索・質問応答システム</span><span class="res"><span lang="en">Search by meaning, with automatic provider fallback</span><span lang="ja">意味で検索、AIサービス停止時も自動切替</span></span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Key information is often buried in long manuals and records, where a keyword search can miss it.</span><span lang="ja">必要な答えは長いマニュアルや記録の中に埋もれがちで、通常の検索では正確な言葉を入力しないと見つかりません。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Searches manufacturing documents by meaning rather than exact wording</span><span lang="ja">意味で検索するため、言い回しが違っても該当箇所が見つかります</span></li>
-          <li><span lang="en">Ranks the most relevant passages and generates an answer from them</span><span lang="ja">役立つ順に並べ替え、その内容をもとに回答を生成します</span></li>
-          <li><span lang="en">Switches to another AI provider automatically if one becomes unavailable</span><span lang="ja">AIサービスが停止しても、別のサービスに切り替えて動き続けます</span></li>
-        </ul>
-        <p class="tech">Python, FastAPI, LangChain, LangGraph, BGE-M3, pgvector, Docker</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/RAG-AI-Search-QA-System" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="rag">
-        <h4><span lang="en">Search the manuals</span><span lang="ja">マニュアルを検索</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="稲" aria-hidden="true"></b><span><span lang="en">Rice-paddy carbon credit MRV</span><span lang="ja">衛星データ×AI カーボンクレジットMRV</span><span class="res"><span lang="en">Satellite radar checks each farmer's drainage claim</span><span lang="ja">農家の中干し申告を衛星レーダーで検証</span></span></span><small><span lang="en">Personal project, 2026</span><span lang="ja">個人開発、2026年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Draining rice paddies for longer cuts methane, and Japan's J-Credit scheme pays farmers for it. Proving the drainage really happened is the hard part: today it relies on paperwork and photos, which are slow to audit.</span><span lang="ja">水田の中干しを延長するとメタン排出が減り、J-クレジットとして農家の収入になります。難しいのは「本当に実施したか」の証明で、現在は書類と写真に頼っており、検証に時間がかかります。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Compares the declared drainage dates with Sentinel-1 radar, which sees through rainy-season clouds, and marks each field verified, suspicious or insufficient data</span><span lang="ja">申告された中干し日程を、梅雨の雲も透過するSentinel-1衛星レーダーと照合し、圃場ごとに「検証済み・要確認・データ不足」を判定します</span></li>
-          <li><span lang="en">Checks that each photo's GPS position is inside the field and its date is inside the drainage period</span><span lang="ja">写真のGPS位置が圃場内か、撮影日が中干し期間内かを確認します</span></li>
-          <li><span lang="en">Estimates the CO₂ reduction with an uncertainty range from 1,000 Monte Carlo runs, and logs every change for audit</span><span lang="ja">CO₂削減量をモンテカルロ法（1,000回）による不確実性の幅付きで推計し、すべての変更を監査ログに記録します</span></li>
-          <li><span lang="en">Dashboard and map for the aggregator; a simple Japanese mobile page with voice input for farmers</span><span lang="ja">事業者向けにダッシュボードと地図、農家向けに音声入力対応のシンプルなスマホ画面を用意しました</span></li>
-          <li><span lang="en">A local LLM assistant answers from the system's own data and cites J-Credit documents by page</span><span lang="ja">ローカルLLMのアシスタントが、システムのデータをもとに回答し、J-クレジット文書をページ番号付きで引用します</span></li>
-        </ul>
-        <p class="tech">Python, FastAPI, PostgreSQL, React, TypeScript, MapLibre, Sentinel-1, Ollama, Docker</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/green-carbon-mrv" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="mrv">
-        <h4><span lang="en">Check a field</span><span lang="ja">圃場を検証する</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with made-up fields and a teaching model, not an official J-Credit calculation.</span><span lang="ja">簡易例です。圃場は架空で、推計は学習用モデルです（J-クレジットの正式な算定ではありません）。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="試" aria-hidden="true"></b><span><span lang="en">Exam management platform</span><span lang="ja">試験管理システム</span><span class="res"><span lang="en">From exam creation to automatic scoring</span><span lang="ja">試験作成から自動採点まで</span></span></span><small><span lang="en">Nichi-In team project, 2026</span><span lang="ja">社内チーム開発、2026年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Creating, distributing and marking exams by hand is slow and delays results.</span><span lang="ja">試験の作成、配布、採点を手作業で行うと時間がかかり、結果が出るまで受験者も待たされます。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Organizes questions by subject, topic and difficulty, and generates exams from selected criteria</span><span lang="ja">問題を科目・トピック・難易度別に管理し、条件を選ぶだけで試験を自動生成します</span></li>
-          <li><span lang="en">Delivers exams through secure, time-limited links</span><span lang="ja">期限付きリンクで配信し、認証された受験者だけが開けます</span></li>
-          <li><span lang="en">Scores answers automatically and presents the results in charts</span><span lang="ja">自動で採点し、結果を集計してグラフで表示します</span></li>
-        </ul>
-        <p class="tech">React, Node.js, Express, MongoDB, JWT</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/MCQ-Exam-Management-System" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="exam">
-        <h4><span lang="en">Take a short exam</span><span lang="ja">ミニ試験を受ける</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="乗" aria-hidden="true"></b><span><span lang="en">Carpool matching</span><span lang="ja">相乗りマッチングシステム</span><span class="res"><span lang="en">Matches riders and drivers by route and time</span><span lang="ja">経路と時間で同乗者を自動マッチング</span></span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">People travelling the same route often travel separately because they have no simple way to connect.</span><span lang="ja">同じ時間に同じ方向へ向かう人がいても、お互いを見つける手段がなく、別々に移動しがちです。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Matches drivers and riders by origin, destination and time</span><span lang="ja">出発地・目的地・時間帯をもとに、運転者と同乗者をマッチングします</span></li>
-          <li><span lang="en">Provides user registration and secure sign-in</span><span lang="ja">ユーザー登録とログインで、利用者ごとに情報を管理します</span></li>
-          <li><span lang="en">Connects the frontend and the matching system through REST APIs</span><span lang="ja">REST APIで画面とマッチング処理をつないでいます</span></li>
-        </ul>
-        <p class="tech">Python, Django, FastAPI, React, MySQL</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/Carpooling-Matching-System" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="ride">
-        <h4><span lang="en">Find a ride</span><span lang="ja">相乗りを探す</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="株" aria-hidden="true"></b><span><span lang="en">Nikkei 225 analysis</span><span lang="ja">日経225データ分析</span><span class="res"><span lang="en">Shows long-term trends and volatile periods</span><span lang="ja">長期トレンドと変動の激しい時期を可視化</span></span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Daily price fluctuations make it difficult to identify market trends and periods of high volatility.</span><span lang="ja">株価は毎日大きく動くため、市場全体の方向や、変動が激しかった時期を読み取るのは簡単ではありません。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Collects and prepares Nikkei 225 price data for analysis</span><span lang="ja">日経225の価格データを収集し、分析しやすい形に整えます</span></li>
-          <li><span lang="en">Identifies long-term trends and volatile periods using time-series analysis</span><span lang="ja">日々の細かな動きから長期トレンドを取り出し、変動の激しい時期を見つけます</span></li>
-          <li><span lang="en">Presents the findings in charts and dashboards</span><span lang="ja">結果をグラフとダッシュボードでわかりやすく表示します</span></li>
-        </ul>
-        <p class="tech">Python, Pandas, NumPy, Seaborn, Power BI</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/Nikkei-225-Stock-Data-Analysis" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="nikkei">
-        <h4><span lang="en">Find the trend</span><span lang="ja">トレンドを見つける</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="球" aria-hidden="true"></b><span><span lang="en">IPL cricket dashboard</span><span lang="ja">IPLクリケット分析ダッシュボード</span><span class="res"><span lang="en">Every season compared in one dashboard</span><span lang="ja">全シーズンを1つの画面で比較</span></span></span><small><span lang="en">Zidio internship, 2024</span><span lang="ja">Zidio インターンシップ、2024年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Comparing teams and players across a season requires reviewing a large number of match records.</span><span lang="ja">クリケットの1シーズンには膨大な試合記録があり、「今年伸びたチームは？」という簡単な疑問でも調べるのは大変です。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Combines match results, player performance and team statistics in one dashboard</span><span lang="ja">試合結果、選手成績、チーム統計を1つのダッシュボードにまとめます</span></li>
-          <li><span lang="en">Supports filtering by multiple criteria</span><span lang="ja">条件を組み合わせて、知りたい内容だけを比較できます</span></li>
-          <li><span lang="en">Updates charts as filters change</span><span lang="ja">条件を変えると、グラフがすぐに切り替わります</span></li>
-        </ul>
-        <p class="tech">Power BI, Python, Pandas, MySQL</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/IPL-Data-Analysis-Dashboard" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="ipl">
-        <h4><span lang="en">Compare the teams</span><span lang="ja">チームを比べる</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-  <article class="scroll">
-    <h3><button type="button" aria-expanded="false"><b class="kanji" data-k="予" aria-hidden="true"></b><span><span lang="en">Financial forecasting</span><span lang="ja">金融時系列データの予測</span><span class="res"><span lang="en">Price forecasts with ARIMA and SARIMA</span><span lang="ja">ARIMA／SARIMAで価格を予測</span></span></span><small><span lang="en">ITC Infotech internship, 2024</span><span lang="ja">ITC Infotech インターンシップ、2024年</span></small></button></h3>
-    <div class="body"><div><div class="split">
-      <div>
-        <h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
-        <p><span lang="en">Trends and seasonal patterns in financial data are difficult to identify and project by eye.</span><span lang="ja">過去の価格にはトレンドや周期的な動きがありますが、目で見て判断し、将来を予測するのは困難です。</span></p>
-        <h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
-        <ul>
-          <li><span lang="en">Analyzes trends and seasonality in cryptocurrency and stock prices</span><span lang="ja">暗号資産と株価を分析し、トレンドと周期性を見つけます</span></li>
-          <li><span lang="en">Forecasts price movements with ARIMA models</span><span lang="ja">過去の動きから学ぶ統計モデルARIMAで、将来の価格を予測します</span></li>
-          <li><span lang="en">Uses SARIMA models to account for seasonal patterns</span><span lang="ja">周期性がある場合はSARIMAを使い、その動きも予測に反映します</span></li>
-        </ul>
-        <p class="tech">Python, Pandas, statsmodels, Flask, Tkinter</p>
-        <p class="repo"><a href="https://github.com/anandgowda2255w/Time-Series-Analysis-and-Forecasting" target="_blank" rel="noopener"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
-      </div>
-      <div class="demo" data-demo="fore">
-        <h4><span lang="en">Make a forecast</span><span lang="ja">予測してみる</span></h4>
-        <p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
-        <div class="ui"></div>
-        <p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
-      </div>
-    </div></div></div>
-  </article>
-</section>
+<section class="wrap" id="about"><h2 class="cut"><span lang="en">About me</span><span lang="ja">自己紹介</span></h2><p><span lang="en">I work in English and Japanese at Nichi-In Software Solutions. My background in mathematics and computer science shapes how I evaluate AI systems. I compare models with simple baselines and build review tools for the cases they get wrong.</span><span lang="ja">日印ソフトウェアで日本語と英語を使って開発しています。数学とコンピュータサイエンスの知識を生かし、AIモデルをシンプルな手法と比較しながら、誤りを人が確認・修正できる仕組みを作っています。</span></p></section><section class="wrap" id="projects" tabindex="-1">
+<h2 class="cut"><span lang="en">Featured AI projects</span><span lang="ja">主なAI開発実績</span></h2>
+<!-- To add a project, copy one <article> block and change the text. -->
 
+
+
+
+
+
+
+
+
+<article class="scroll open" id="document-ai">
+<h3><button aria-controls="document-ai-panel" aria-expanded="true" type="button"><b aria-hidden="true" class="kanji" data-k="票"></b><span><span lang="en">Japanese document AI</span><span lang="ja">日本語業務文書のAI抽出</span><span class="res"><span lang="en">Header fields correct on synthetic inputs · PDF 400/400 · scans 314/400</span><span lang="ja">合成文書のヘッダー項目正解数　PDF 400/400・スキャン 314/400</span></span></span><small><span lang="en">Personal project, 2026</span><span lang="ja">個人開発、2026年</span></small></button></h3>
+<div class="body" id="document-ai-panel"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">How can reviewers catch a wrong total or missing line item before approving an invoice?</span><span lang="ja">請求書の承認前に、合計金額の誤りや明細の漏れをどう見つけるか。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul><li><span lang="en">Extracted headers and line items from Japanese forms, then checked dates, tax and registration numbers.</span><span lang="ja">日本語の帳票からヘッダーと明細を抽出し、和暦・税額・登録番号を検証しました。</span></li><li><span lang="en">Built a LangGraph workflow that retries failed checks and routes uncertain fields to a reviewer.</span><span lang="ja">LangGraphで検証に失敗した項目を再処理し、信頼度の低い値を人が確認できるようにしました。</span></li></ul><details class="case"><summary><span lang="en">Architecture and trade-offs</span><span lang="ja">構成と設計上の判断</span></summary><p class="flow"><span lang="en">PDF / OCR → Layout → Validation → Review</span><span lang="ja">PDF・OCR → レイアウト解析 → 検証 → 人手確認</span></p><p><span lang="en">On 40 synthetic scans, retries raised header accuracy from 76.25% to 78.5%, while row F1 fell from 0.648 to 0.627. Reviewers still need to check the rows.</span><span lang="ja">合成スキャン40件で、再処理によりヘッダー正解率は76.25%から78.5%に改善しました。一方、明細行のF1は0.648から0.627に低下し、目視確認が必要です。</span></p></details>
+<p class="tech">Python · FastAPI · Tesseract · LangGraph · React</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/jp-doc-ai-extractor/tree/feature/document-ai-upgrade" rel="noopener" target="_blank"><span lang="en">Code and documentation ↗</span><span lang="ja">コードと技術資料 ↗</span></a></p>
+</div>
+<div class="demo" data-demo="doc">
+<h4><span lang="en">Extract a scanned document</span><span lang="ja">スキャン文書から抽出</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with made-up documents.</span><span lang="ja">簡易例です。文書は架空のものです。</span></p>
+</div>
+</div></div></div>
+</article><article class="scroll" id="rag">
+<h3><button aria-controls="rag-panel" aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="索"></b><span><span lang="en">Agentic RAG for bilingual policy search</span><span lang="ja">日英の社内規程を検索するエージェント型RAG</span><span class="res"><span lang="en">Recall@5 rose from 74.04% to 100% on 52 answerable synthetic questions</span><span lang="ja">回答可能な合成質問52件でRecall@5が74.04%から100%に向上</span></span></span><small><span lang="en">Nichi-In · portfolio extension</span><span lang="ja">社内開発・個人拡張</span></small></button></h3>
+<div class="body" id="rag-panel"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">What if the deadline and the person who approves exceptions appear in different policies?</span><span lang="ja">申請期限と例外の承認者が別々の規程に書かれている場合、両方の根拠をどう示すか。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul><li><span lang="en">Extended document search with graph links between related passages, source citations and refusal when evidence is missing.</span><span lang="ja">関連する条文をグラフで結び、根拠の引用と、情報不足時の回答保留を実装しました。</span></li><li><span lang="en">Compared retrieval strategies on Japanese and English questions and recorded latency and estimated API costs.</span><span lang="ja">日英の質問で検索手法を比較し、処理時間とAPI費用の推定値を記録しました。</span></li></ul><details class="case"><summary><span lang="en">Architecture and trade-offs</span><span lang="ja">構成と設計上の判断</span></summary><p class="flow"><span lang="en">Question → Retrieval → Linked passages → Cited answer</span><span lang="ja">質問 → 検索 → 関連条文 → 出典付き回答</span></p><p><span lang="en">On 26 answerable Japanese test questions, Recall@5 rose from 71.15% with BM25 to 100% with graph retrieval. This measures evidence retrieval on synthetic policies, not answer quality.</span><span lang="ja">回答可能な日本語のテスト質問26件で、Recall@5はBM25の71.15%からグラフ検索の100%に向上しました。合成規程に対する検索性能の評価で、回答の正確性は別に評価する必要があります。</span></p></details>
+<p class="tech">Python · FastAPI · BM25 · GraphRAG · Docker</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/RAG-AI-Search-QA-System/tree/feature/enterprise-agentic-rag" rel="noopener" target="_blank"><span lang="en">Code and documentation ↗</span><span lang="ja">コードと技術資料 ↗</span></a></p>
+</div>
+<div class="demo" data-demo="rag">
+<h4><span lang="en">Search the manuals</span><span lang="ja">マニュアルを検索</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+</div>
+</div></div></div>
+</article><article class="scroll" id="manufacturing">
+<h3><button aria-controls="manufacturing-panel" aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="問"></b><span><span lang="en">Manufacturing AI assistant</span><span lang="ja">製造現場向けAIアシスタント</span><span class="res"><span lang="en">From a question about downtime to a shift-level breakdown</span><span lang="ja">停止時間の質問からシフト別の内訳を表示</span></span></span><small><span lang="en">Nichi-In, 2026</span><span lang="ja">日印ソフトウェア、2026年</span></small></button></h3>
+<div class="body" id="manufacturing-panel"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">Which line lost the most time last week, and why?</span><span lang="ja">先週、停止時間が最も長かったラインはどこか。主な原因は何か。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul><li><span lang="en">Connected plain-English questions to read-only reports for equipment effectiveness, downtime and production.</span><span lang="ja">英語の質問から、設備総合効率（OEE）・停止時間・生産実績の読み取り専用レポートを呼び出せるようにしました。</span></li><li><span lang="en">Kept the calculations in reporting code. The local model interprets the request and explains the result.</span><span lang="ja">集計はレポート側で行い、ローカルLLMは質問の解釈と結果の説明を担当します。</span></li></ul><details class="case"><summary><span lang="en">Architecture and trade-offs</span><span lang="ja">構成と設計上の判断</span></summary><p class="flow"><span lang="en">Question → Local model → Report function → Chart</span><span lang="ja">質問 → ローカルLLM → 集計処理 → グラフ</span></p><p><span lang="en">The model cannot write SQL or change reported figures. Try the sample questions to inspect which function handles each request. MCP was a research topic.</span><span lang="ja">モデルはSQLを作成せず、集計値も変更できません。サンプルでは質問に対応する関数を確認できます。MCP連携は調査対象です。</span></p></details>
+<p class="tech">Python · FastAPI · PostgreSQL · Ollama · Streamlit</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/Manufacturing-AI-Assistant" rel="noopener" target="_blank"><span lang="en">Code and documentation ↗</span><span lang="ja">コードと技術資料 ↗</span></a></p>
+</div>
+<div class="demo">
+<h4><span lang="en">Try a question</span><span lang="ja">質問してみる</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="qs" id="qs"></div>
+<div aria-live="polite" id="out"></div>
+<p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。数値はサンプルです。</span></p>
+</div>
+</div></div></div>
+</article><article class="scroll" id="satellite">
+<h3><button aria-controls="satellite-panel" aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="稲"></b><span><span lang="en">Satellite monitoring for rice paddies</span><span lang="ja">衛星データを使った水田の中干し確認</span><span class="res"><span lang="en">Flood mapping F1 · radar threshold 0.7211 → LightGBM 0.7604</span><span lang="ja">浸水域検出のF1　しきい値法 0.7211 → LightGBM 0.7604</span></span></span><small><span lang="en">Personal project, 2026</span><span lang="ja">個人開発、2026年</span></small></button></h3>
+<div class="body" id="satellite-panel"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">How can reviewers assess a drainage declaration during cloudy weather?</span><span lang="ja">雲の多い時期に、水田の中干し申告をどう確認するか。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul><li><span lang="en">Compared declared dates with Sentinel-1 radar observations and checked the location and timing of submitted photos.</span><span lang="ja">中干しの申告期間とSentinel-1の観測結果を照合し、写真の撮影位置と日時を確認します。</span></li><li><span lang="en">Compared water detection models by region and used SHAP to explain the tree model’s predictions.</span><span lang="ja">地域ごとにデータを分けて水域検出モデルを比較し、SHAPで予測の根拠を分析しました。</span></li></ul><details class="case"><summary><span lang="en">Architecture and trade-offs</span><span lang="ja">構成と設計上の判断</span></summary><p class="flow"><span lang="en">Radar → Water indicators → Evidence → Human review</span><span lang="ja">レーダー観測 → 水域指標 → 根拠資料 → 担当者の確認</span></p><p><span lang="en">The comparison covers 117,314 valid Sen1Floods11 test pixels. Flood labels cannot establish rice drainage accuracy or certify J-Credits.</span><span lang="ja">Sen1Floods11の有効なテスト画素117,314件で評価しました。浸水ラベルだけでは中干しの判定精度を示せず、J-クレジットの認証にも使えません。</span></p></details>
+<p class="tech">Sentinel-1 · LightGBM · SHAP · FastAPI · MapLibre</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/green-carbon-mrv/tree/feature/geospatial-ml-agentic-mrv" rel="noopener" target="_blank"><span lang="en">Code and documentation ↗</span><span lang="ja">コードと技術資料 ↗</span></a></p>
+</div>
+<div class="demo" data-demo="mrv">
+<h4><span lang="en">Check a field</span><span lang="ja">圃場を検証する</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with made-up fields and a teaching model, not an official J-Credit calculation.</span><span lang="ja">簡易例です。圃場は架空で、推計は学習用モデルです（J-クレジットの正式な算定ではありません）。</span></p>
+</div>
+</div></div></div>
+</article><article class="scroll" id="forecast">
+<h3><button aria-controls="forecast-panel" aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="株"></b><span><span lang="en">Nikkei 225 forecasting and MLOps</span><span lang="ja">日経平均の時系列予測とMLOps</span><span class="res"><span lang="en">488 test sessions · next-day return MAE 1.01993 → 1.01521</span><span lang="ja">テスト期間488営業日・翌日リターンのMAE 1.01993 → 1.01521</span></span></span><small><span lang="en">Training · portfolio extension</span><span lang="ja">研修・個人拡張</span></small></button></h3>
+<div class="body" id="forecast-panel"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">Can a model improve on predicting zero return for tomorrow?</span><span lang="ja">翌日のリターンをゼロと予測する基準を上回れるか。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul><li><span lang="en">Compared ARIMA, LightGBM, LSTM and Chronos-Bolt against naive forecasts for returns and volatility.</span><span lang="ja">リターンと変動率について、単純な予測手法とARIMA、LightGBM、LSTM、Chronos-Boltを比較しました。</span></li><li><span lang="en">Tracked experiments in MLflow, monitored drift and tested trading rules with transaction costs.</span><span lang="ja">MLflowで実験を記録し、分布の変化を監視しながら取引費用を含めて検証しました。</span></li></ul><details class="case"><summary><span lang="en">Architecture and trade-offs</span><span lang="ja">構成と設計上の判断</span></summary><p class="flow"><span lang="en">Daily closes → Walk-forward test → Error analysis → Backtest</span><span lang="ja">終値 → 逐次検証 → 誤差分析 → バックテスト</span></p><p><span lang="en">The LSTM beat the zero-return baseline by a small margin on 2024–25 data. A lower forecast error does not guarantee a profitable strategy. Research only.</span><span lang="ja">2024〜2025年のデータでは、LSTMがゼロ予測をわずかに上回りました。予測誤差の改善は収益を保証しません。研究目的の分析です。</span></p></details>
+<p class="tech">Python · LightGBM · LSTM · Chronos-Bolt · MLflow</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/Nikkei-225-Stock-Data-Analysis/tree/feature/forecast-mlops" rel="noopener" target="_blank"><span lang="en">Code and documentation ↗</span><span lang="ja">コードと技術資料 ↗</span></a></p>
+</div>
+<div class="demo" data-demo="nikkei">
+<h4><span lang="en">Find the trend</span><span lang="ja">トレンドを見つける</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+</div>
+</div></div></div>
+</article><article class="scroll" id="adaptive">
+<h3><button aria-controls="adaptive-panel" aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="試"></b><span><span lang="en">Generative AI and adaptive exams</span><span lang="ja">生成AIと適応型テスト</span><span class="res"><span lang="en">Ability RMSE fell 14.9% in a simulation of 1,000 learners</span><span lang="ja">仮想受験者1,000人の能力推定RMSEが14.9%低下</span></span></span><small><span lang="en">Team project · portfolio extension</span><span lang="ja">チーム開発・個人拡張</span></small></button></h3>
+<div class="body" id="adaptive-panel"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">How can teachers verify generated questions and keep answers hidden during a test?</span><span lang="ja">生成した問題を教員が検証し、試験中の解答開示をどう防ぐか。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul><li><span lang="en">Extended a team exam platform with PDF page citations, duplicate warnings, optional second-model review and teacher approval.</span><span lang="ja">チーム開発の試験システムに、PDFの出典ページ、重複警告、別モデルによる任意の検証、教員承認を追加しました。</span></li><li><span lang="en">Used a Rasch model to select the next question. During exams the server restricts help to navigation.</span><span lang="ja">ラッシュモデルで次の問題を選択し、試験中のサポートはサーバー側で操作案内に限定しました。</span></li></ul><details class="case"><summary><span lang="en">Architecture and trade-offs</span><span lang="ja">構成と設計上の判断</span></summary><p class="flow"><span lang="en">PDF → Draft → Teacher review → Adaptive test</span><span lang="ja">PDF → 問題案 → 教員確認 → 適応型テスト</span></p><p><span lang="en">At ten items per learner, ability RMSE fell from 0.782 on fixed tests to 0.666 with adaptive selection. Real learning outcomes remain untested.</span><span lang="ja">各10問のシミュレーションで、能力推定のRMSEは固定式の0.782から適応型の0.666に低下しました。実際の学習効果は未検証です。</span></p></details>
+<p class="tech">TypeScript · React · Express · MongoDB · IRT · Docker</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/MCQ-Exam-Management-System/tree/feature/adaptive-exams" rel="noopener" target="_blank"><span lang="en">Code and documentation ↗</span><span lang="ja">コードと技術資料 ↗</span></a></p>
+</div>
+<div class="demo" data-demo="exam">
+<h4><span lang="en">Take a short exam</span><span lang="ja">ミニ試験を受ける</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+</div>
+</div></div></div>
+</article></section>
 <section id="skills">
-  <div class="wrap">
-    <h2 class="cut"><span lang="en">Skills</span><span lang="ja">スキル</span></h2>
-    <p class="sub js-only"><span lang="en">Select an element to view the related skills.</span><span lang="ja">要素を選択すると、関連するスキルを表示します。</span></p>
-    <dl class="skill-list nojs">
-      <dt><span lang="en">Generative AI</span><span lang="ja">生成AI</span></dt><dd>Tool calling, RAG, LangChain, LangGraph, Ollama, MCP</dd>
-      <dt><span lang="en">Web and backend</span><span lang="ja">Web・バックエンド</span></dt><dd>Python, FastAPI, Django, Node.js, Express, React</dd>
-      <dt><span lang="en">Databases</span><span lang="ja">データベース</span></dt><dd>PostgreSQL, pgvector, MySQL, MongoDB, SQLite</dd>
-      <dt><span lang="en">Data analysis</span><span lang="ja">データ分析</span></dt><dd>Pandas, NumPy, Power BI, Streamlit, statsmodels</dd>
-      <dt><span lang="en">Languages</span><span lang="ja">語学</span></dt><dd><span lang="en">Japanese (JLPT N3 passed; N2 taken December 2026, awaiting result), English (business level), Kannada (native)</span><span lang="ja">日本語（JLPT N3合格、2026年12月N2受験済み・結果待ち）、英語（ビジネスレベル）、カンナダ語（母語）</span></dd>
-    </dl>
-    <div class="elements js-only" id="elements"></div>
-  </div>
-  <canvas id="slash" class="js-only" aria-hidden="true"></canvas>
-  <div class="wrap tech-out js-only" id="techOut" aria-live="polite"></div>
+<div class="wrap">
+<h2 class="cut"><span lang="en">Skills</span><span lang="ja">スキル</span></h2>
+<p class="sub js-only"><span lang="en">Select an element to view the related skills.</span><span lang="ja">要素を選択すると、関連するスキルを表示します。</span></p>
+<dl class="skill-list nojs">
+<dt><span lang="en">Generative AI</span><span lang="ja">生成AI</span></dt><dd>RAG, LangGraph, tool calling, OCR, embeddings, Ollama, MCP</dd>
+<dt><span lang="en">Web engineering and MLOps</span><span lang="ja">Web開発・MLOps</span></dt><dd>Python, FastAPI, Django, React, TypeScript, Node.js, Docker, MLflow, GitHub Actions</dd>
+<dt><span lang="en">Databases</span><span lang="ja">データベース</span></dt><dd>PostgreSQL, pgvector, MySQL, MongoDB, SQLite</dd>
+<dt><span lang="en">Machine learning and evaluation</span><span lang="ja">機械学習・評価</span></dt><dd>LightGBM, LSTM, SHAP, Pandas, Recall@5, MRR, F1, RMSE</dd>
+<dt><span lang="en">Languages</span><span lang="ja">語学</span></dt><dd><span lang="en">Japanese (JLPT N3 passed; N2 taken December 2026, awaiting result), English (business level), Kannada (native)</span><span lang="ja">日本語（JLPT N3合格、2026年12月N2受験済み・結果待ち）、英語（ビジネスレベル）、カンナダ語（母語）</span></dd>
+</dl>
+<div class="elements js-only" id="elements"></div>
+</div>
+<canvas aria-hidden="true" class="js-only" id="slash"></canvas>
+<div aria-live="polite" class="wrap tech-out js-only" id="techOut"></div>
 </section>
-
 <section class="wrap" id="experience">
-  <h2 class="cut"><span lang="en">Experience</span><span lang="ja">経歴</span></h2>
-  <div class="path">
-    <div class="katana" aria-hidden="true"><i></i><u></u><b></b></div>
-    <ul>
-      <li><h3><span lang="en">Bilingual Engineer</span><span lang="ja">バイリンガルエンジニア</span></h3><p><span lang="en">Nichi-In Software Solutions, August 2025 to now</span><span lang="ja">日印ソフトウェア、2025年8月〜現在</span></p></li>
-      <li><h3><span lang="en">Japanese-Language Proficiency Test (JLPT)</span><span lang="ja">日本語能力試験（JLPT）</span></h3><p><span lang="en">N3 passed, July 2026. N2 taken December 2026, awaiting result</span><span lang="ja">N3 合格（2026年7月）／ N2 受験済み（2026年12月、結果待ち）</span></p></li>
-      <li><h3><span lang="en">Bachelor's degree, Mathematics and Computer Science</span><span lang="ja">数学・コンピュータサイエンス専攻 学士</span></h3><p><span lang="en">Nrupathunga University, graduated July 2025</span><span lang="ja">ヌルパトゥンガ大学、2025年7月卒業</span></p></li>
-      <li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p><span lang="en">Zidio Development, completed February 2025</span><span lang="ja">Zidio Development、2025年2月修了</span></p></li>
-      <li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p><span lang="en">ITC Infotech, August 2024</span><span lang="ja">ITC Infotech、2024年8月修了</span></p></li>
-    </ul>
-  </div>
+<h2 class="cut"><span lang="en">Experience and education</span><span lang="ja">職歴・学歴・資格</span></h2>
+<div class="path">
+<div aria-hidden="true" class="katana"><i></i><u></u><b></b></div>
+<ul>
+<li><h3><span lang="en">Bilingual Engineer</span><span lang="ja">バイリンガルエンジニア</span></h3><p><span lang="en">Nichi-In Software Solutions, August 2025 to now</span><span lang="ja">日印ソフトウェア、2025年8月〜現在</span></p><p class="job"><span lang="en">Worked on natural-language access to manufacturing reports, document retrieval and a team-built assessment platform. Explored MCP integration for read-only reporting.</span><span lang="ja">製造レポートへの自然言語によるアクセス、文書検索、試験管理システムのチーム開発に携わり、読み取り専用のレポート機能とMCPの連携を調査しました。</span></p></li>
+<li><h3><span lang="en">Japanese-Language Proficiency Test (JLPT)</span><span lang="ja">日本語能力試験（JLPT）</span></h3><p><span lang="en">N3 passed, July 2026. N2 taken December 2026, awaiting result</span><span lang="ja">N3 合格（2026年7月）／ N2 受験済み（2026年12月、結果待ち）</span></p></li>
+<li><h3><span lang="en">Bachelor's degree, Mathematics and Computer Science</span><span lang="ja">数学・コンピュータサイエンス専攻 学士</span></h3><p><span lang="en">Nrupathunga University, graduated July 2025</span><span lang="ja">ヌルパトゥンガ大学、2025年7月卒業</span></p></li>
+<li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p><span lang="en">Zidio Development, completed February 2025</span><span lang="ja">Zidio Development、2025年2月修了</span></p></li>
+<li><h3><span lang="en">Data analytics intern</span><span lang="ja">データアナリティクス インターン</span></h3><p><span lang="en">ITC Infotech, August 2024</span><span lang="ja">ITC Infotech、2024年8月修了</span></p></li>
+</ul>
+</div>
 </section>
-
-<section class="dawn" id="contact">
-  <div class="sun" aria-hidden="true"></div>
-  <svg class="fuji" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <path fill="#27305f" d="M180 420C420 330 560 190 650 92l26-10 22 9 24-10 26 10 24-8 24 12c86 96 226 235 470 325z"/>
-    <path fill="#f4f1f4" d="M650 92l26-10 22 9 24-10 26 10 24-8 24 12 62 66-34 4-22 30-30-34-22 44-30-46-24 40-26-38-30 26-12-28-30 2z"/>
-    <path fill="#141c40" d="M0 350q120-60 260-20t280 10 300-14 290 8 310-24v110H0z"/>
-    <path fill="#080c1c" d="M0 392q200-36 420-12t460-6 560 4v42H0z"/>
-  </svg>
-  <div class="wrap">
-    <h2 class="cut"><span lang="en">Get in touch</span><span lang="ja">お問い合わせ</span></h2>
-    <p class="links"><a class="btn" href="mailto:anandsumi555@gmail.com">anandsumi555@gmail.com</a><a href="https://github.com/anandgowda2255w">GitHub</a><a href="https://www.linkedin.com/in/anandgowda/">LinkedIn</a><a href="files/Nagraj_Anand_SkillSheet_JA.pdf" download><span lang="en">Skill sheet (PDF, Japanese)</span><span lang="ja">職務経歴書（PDF）</span></a></p>
-  </div>
+<details class="wrap more"><summary><span lang="en">Earlier projects (3)</span><span lang="ja">その他の開発実績（3件）</span></summary><article class="scroll">
+<h3><button aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="乗"></b><span><span lang="en">Carpool matching</span><span lang="ja">相乗りマッチングシステム</span><span class="res"><span lang="en">Matches riders and drivers by route and time</span><span lang="ja">経路と時間で同乗者を自動マッチング</span></span></span><small><span lang="en">Nichi-In training, 2025</span><span lang="ja">社内研修、2025年</span></small></button></h3>
+<div class="body"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">People travelling the same route often travel separately because they have no simple way to connect.</span><span lang="ja">同じ時間に同じ方向へ向かう人がいても、お互いを見つける手段がなく、別々に移動しがちです。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul>
+<li><span lang="en">Matches drivers and riders by origin, destination and time</span><span lang="ja">出発地・目的地・時間帯をもとに、運転者と同乗者をマッチングします</span></li>
+<li><span lang="en">Provides user registration and secure sign-in</span><span lang="ja">ユーザー登録とログインで、利用者ごとに情報を管理します</span></li>
+<li><span lang="en">Connects the frontend and the matching system through REST APIs</span><span lang="ja">REST APIで画面とマッチング処理をつないでいます</span></li>
+</ul>
+<p class="tech">Python, Django, FastAPI, React, MySQL</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/Carpooling-Matching-System" rel="noopener" target="_blank"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
+</div>
+<div class="demo" data-demo="ride">
+<h4><span lang="en">Find a ride</span><span lang="ja">相乗りを探す</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+</div>
+</div></div></div>
+</article><article class="scroll">
+<h3><button aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="球"></b><span><span lang="en">IPL cricket dashboard</span><span lang="ja">IPLクリケット分析ダッシュボード</span><span class="res"><span lang="en">Every season compared in one dashboard</span><span lang="ja">全シーズンを1つの画面で比較</span></span></span><small><span lang="en">Zidio internship, 2024</span><span lang="ja">Zidio インターンシップ、2024年</span></small></button></h3>
+<div class="body"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">Comparing teams and players across a season requires reviewing a large number of match records.</span><span lang="ja">クリケットの1シーズンには膨大な試合記録があり、「今年伸びたチームは？」という簡単な疑問でも調べるのは大変です。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul>
+<li><span lang="en">Combines match results, player performance and team statistics in one dashboard</span><span lang="ja">試合結果、選手成績、チーム統計を1つのダッシュボードにまとめます</span></li>
+<li><span lang="en">Supports filtering by multiple criteria</span><span lang="ja">条件を組み合わせて、知りたい内容だけを比較できます</span></li>
+<li><span lang="en">Updates charts as filters change</span><span lang="ja">条件を変えると、グラフがすぐに切り替わります</span></li>
+</ul>
+<p class="tech">Power BI, Python, Pandas, MySQL</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/IPL-Data-Analysis-Dashboard" rel="noopener" target="_blank"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
+</div>
+<div class="demo" data-demo="ipl">
+<h4><span lang="en">Compare the teams</span><span lang="ja">チームを比べる</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+</div>
+</div></div></div>
+</article><article class="scroll">
+<h3><button aria-expanded="false" type="button"><b aria-hidden="true" class="kanji" data-k="予"></b><span><span lang="en">Financial forecasting</span><span lang="ja">金融時系列データの予測</span><span class="res"><span lang="en">Price forecasts with ARIMA and SARIMA</span><span lang="ja">ARIMA／SARIMAで価格を予測</span></span></span><small><span lang="en">ITC Infotech internship, 2024</span><span lang="ja">ITC Infotech インターンシップ、2024年</span></small></button></h3>
+<div class="body"><div><div class="split">
+<div>
+<h4><span lang="en">Problem</span><span lang="ja">課題</span></h4>
+<p><span lang="en">Trends and seasonal patterns in financial data are difficult to identify and project by eye.</span><span lang="ja">過去の価格にはトレンドや周期的な動きがありますが、目で見て判断し、将来を予測するのは困難です。</span></p>
+<h4><span lang="en">Solution</span><span lang="ja">解決策</span></h4>
+<ul>
+<li><span lang="en">Analyzes trends and seasonality in cryptocurrency and stock prices</span><span lang="ja">暗号資産と株価を分析し、トレンドと周期性を見つけます</span></li>
+<li><span lang="en">Forecasts price movements with ARIMA models</span><span lang="ja">過去の動きから学ぶ統計モデルARIMAで、将来の価格を予測します</span></li>
+<li><span lang="en">Uses SARIMA models to account for seasonal patterns</span><span lang="ja">周期性がある場合はSARIMAを使い、その動きも予測に反映します</span></li>
+</ul>
+<p class="tech">Python, Pandas, statsmodels, Flask, Tkinter</p>
+<p class="repo"><a href="https://github.com/anandgowda2255w/Time-Series-Analysis-and-Forecasting" rel="noopener" target="_blank"><span lang="en">View code on GitHub</span><span lang="ja">GitHubでコードを見る</span> ↗</a></p>
+</div>
+<div class="demo" data-demo="fore">
+<h4><span lang="en">Make a forecast</span><span lang="ja">予測してみる</span></h4>
+<p class="nojs"><span lang="en">This interactive example needs JavaScript.</span><span lang="ja">このサンプルはJavaScriptを有効にすると操作できます。</span></p>
+<div class="ui"></div>
+<p class="note"><span lang="en">Simplified example with sample data.</span><span lang="ja">簡易例です。データはサンプルです。</span></p>
+</div>
+</div></div></div>
+</article></details><section class="dawn" id="contact">
+<div aria-hidden="true" class="sun"></div>
+<svg aria-hidden="true" class="fuji" preserveaspectratio="xMidYMax slice" viewbox="0 0 1440 420">
+<path d="M180 420C420 330 560 190 650 92l26-10 22 9 24-10 26 10 24-8 24 12c86 96 226 235 470 325z" fill="#27305f"></path>
+<path d="M650 92l26-10 22 9 24-10 26 10 24-8 24 12 62 66-34 4-22 30-30-34-22 44-30-46-24 40-26-38-30 26-12-28-30 2z" fill="#f4f1f4"></path>
+<path d="M0 350q120-60 260-20t280 10 300-14 290 8 310-24v110H0z" fill="#141c40"></path>
+<path d="M0 392q200-36 420-12t460-6 560 4v42H0z" fill="#080c1c"></path>
+</svg>
+<div class="wrap">
+<h2 class="cut"><span lang="en">Get in touch</span><span lang="ja">お問い合わせ</span></h2>
+<p class="links"><a class="btn" href="mailto:anandsumi555@gmail.com">anandsumi555@gmail.com</a><a href="https://github.com/anandgowda2255w">GitHub</a><a href="https://www.linkedin.com/in/anandgowda/">LinkedIn</a><a download="" href="files/Nagraj_Anand_SkillSheet_JA.pdf"><span lang="en">Skill sheet (PDF, Japanese)</span><span lang="ja">職務経歴書（PDF）</span></a><a download="" href="files/Anand-Nagaraju-EN.pdf">English résumé (PDF)</a><a download="" href="files/Anand-Nagaraju-JA.pdf">履歴書（PDF）</a></p>
+</div>
 </section>
 </main>
-
-<div class="run" aria-hidden="true"><svg viewBox="0 0 48 42"><path class="sc" d="M27 13C20 8 12 13 2 7c4 7 14 10 24 9z"/><g class="leg a"><path d="M17 24l7 7-4 9h5"/></g><g class="leg b"><path d="M17 24l7 7-4 9h5"/></g><path class="bd" d="M27 15 17 24"/><path class="am" d="M25 16 7 19M25 18 9 24"/><circle cx="31" cy="10" r="5.5"/></svg></div>
+<div aria-hidden="true" class="run"><svg viewbox="0 0 48 42"><path class="sc" d="M27 13C20 8 12 13 2 7c4 7 14 10 24 9z"></path><g class="leg a"><path d="M17 24l7 7-4 9h5"></path></g><g class="leg b"><path d="M17 24l7 7-4 9h5"></path></g><path class="bd" d="M27 15 17 24"></path><path class="am" d="M25 16 7 19M25 18 9 24"></path><circle cx="31" cy="10" r="5.5"></circle></svg></div>
 <script src="scene.js"></script>
 <script src="demos.js?v=2"></script>
-<script src="script.js"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
