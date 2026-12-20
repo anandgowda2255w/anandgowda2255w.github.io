@@ -257,3 +257,11 @@ summary{cursor:pointer}
  .actions .btn{padding-inline:26px}
  html[data-lang=ja] h1{font-size:min(10vw,2.5rem)}
 }
+.metrics,.downloads{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:32px}
+.metrics a,.downloads a{display:block;color:var(--foam);text-decoration:none;border-top:1px solid var(--line);padding:16px 0}
+.metrics b,.downloads small{display:block;color:var(--water);font-size:1.85rem;line-height:1.4;margin-bottom:6px}
+.downloads{grid-template-columns:repeat(3,minmax(0,1fr));font-weight:700}
+.downloads small{font-weight:400;font-size:1rem;margin:6px 0 0}
+.metrics a:hover,.downloads a:hover{border-color:var(--water);color:var(--water)}
+#resumes{padding-block:48px}
+@media(max-width:760px){.metrics{grid-template-columns:1fr 1fr}.downloads{grid-template-columns:1fr;gap:0}.metrics a{font-size:.94rem}.metrics b{font-size:1.55rem}}

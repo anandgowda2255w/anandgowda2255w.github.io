@@ -163,7 +163,7 @@ addEventListener('resize', onScroll);
 /* Language */
 function setLang(l) {
   root.lang = root.dataset.lang = l;
-  document.title = l === 'ja' ? 'アーナンド・ナーガラージュ | AI・Pythonバックエンドエンジニア' : 'Anand Nagaraju, AI and Python backend engineer';
+  document.title = l === 'ja' ? 'ナーガラージ・アーナンド | AI・Pythonバックエンドエンジニア' : 'Nagaraj Anand, AI and Python backend engineer';
   answer(); renderDemos(); showSkill(); stillLabel(); onScroll();
 }
 $('#lang').onclick = () => {
@@ -176,3 +176,12 @@ $('#lang').onclick = () => {
 };
 setLang(root.lang);
 
+
+document.querySelectorAll('.metrics a').forEach(link => link.addEventListener('click', () => {
+  const project = document.querySelector(link.hash);
+  if (!project.classList.contains('open')) {
+    project.querySelector('h3 button').click();
+    holding++;
+  }
+  requestAnimationFrame(() => project.scrollIntoView({block:'start'}));
+}));
